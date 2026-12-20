@@ -137,6 +137,19 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 .go{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:light-dark(var(--plum),var(--pink))}
 .go::after{content:" \2192"}
 @media(max-width:760px){.sh{grid-template-columns:minmax(0,1fr)}}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid:not(.open)>.card:nth-child(n+4){display:none}
+.more{all:unset;box-sizing:border-box;display:block;margin:22px auto 0;padding:12px 26px;border-radius:999px;border:2px solid var(--plum);font-weight:700;font-size:15px;cursor:pointer;color:light-dark(var(--plum),var(--pink));border-color:currentColor}
+.more:hover,.more:focus-visible{background:var(--alt)}
+@media(max-width:760px){
+ .grid{gap:10px}
+ .card{border-radius:12px}
+ .card .body{padding:8px 9px 10px;gap:3px}
+ .card .d,.card .go,.card .stat{display:none}
+ .card .meta{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .card .t{font-size:12.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .card .badge{font-size:9px;padding:3px 6px;top:6px;left:6px}
+}
 </style>
 
 {{SECTIONS}}
@@ -253,6 +266,9 @@ btn.addEventListener('click',()=>set(!top.classList.contains('open')));
 nav.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&top.classList.contains('open')){set(false);btn.focus()}});
 })();
+</script>
+<script>
+document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const g=b.previousElementSibling,o=g.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Show fewer':b.dataset.label;if(!o)g.closest('.sec').scrollIntoView({behavior:'smooth',block:'start'})}));
 </script>
 </body>
 </html>

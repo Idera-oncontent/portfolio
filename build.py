@@ -68,13 +68,16 @@ def card(i, item, color):
             f'<span class="go">{cta}</span></span></button>')
 
 
+def more(n):  # sections show 3 cards, the rest sit behind this button
+    return f'<button class="more" type="button" aria-expanded="false" data-label="See all {n}">See all {n}</button>' if n > 3 else ''
+
 sections_html = []
 for s in SECTIONS:
     cards = ''.join(card(i, it, s['color']) for i, it in enumerate(ITEMS) if it['sec'] == s['id'])
     sections_html.append(
         f'<section class="sec" id="{s["id"]}"><div class="wrap">'
         f'<div class="sh"><h2><span class="dot" style="background:var(--{s["color"]})"></span>{E(s["name"])}</h2><p>{E(s["intro"])}</p></div>'
-        f'<div class="grid">{cards}</div></div></section>')
+        f'<div class="grid">{cards}</div>{more(sum(1 for it in ITEMS if it["sec"] == s["id"]))}</div></section>')
 
 count = str(len(ITEMS))
 stats = ''.join(f'<li><b>{E(x["number"]).replace("{{COUNT}}", count)}</b><span>{E(x["label"])}</span></li>' for x in site['stats'])
