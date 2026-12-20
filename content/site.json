@@ -1,0 +1,58 @@
+{
+  "headline": "Content strategist, copywriter and YouTube scriptwriter",
+  "intro": "Six years writing search-led articles, buyer's guides, travel guides, research-heavy video scripts, health content and conversion copy for brands in the US, UK, Australia and Nigeria. I've also built two brands of my own, Cardinal Inc and Ivy Cup, so I write knowing what the words have to do for the business.",
+  "email": "idera.oncontent@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/ideramosesoke",
+  "location": "Lagos, Nigeria (WAT, UTC+1)",
+  "stats": [
+    {
+      "number": "2.3M+",
+      "label": "views on three published YouTube scripts"
+    },
+    {
+      "number": "{{COUNT}}",
+      "label": "samples for 17 brands and channels"
+    },
+    {
+      "number": "6.8x",
+      "label": "email order rate vs similar stores (Ivy Cup)"
+    }
+  ],
+  "photo_stats": [
+    {
+      "number": "2.3M+",
+      "label": "YouTube views on my scripts",
+      "colour": "pink"
+    },
+    {
+      "number": "13",
+      "label": "US state guides live",
+      "colour": "green"
+    },
+    {
+      "number": "7",
+      "label": "content types, from scripts to email",
+      "colour": "white"
+    },
+    {
+      "number": "6.8x",
+      "label": "email order rate vs similar stores",
+      "colour": "blue"
+    },
+    {
+      "number": "945K",
+      "label": "views on one script",
+      "colour": "white"
+    },
+    {
+      "number": "6 years",
+      "label": "writing professionally",
+      "colour": "white"
+    },
+    {
+      "number": "US · UK · AU · NG",
+      "label": "audiences I write for",
+      "colour": "green"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Tells Netlify how to turn this repository into the live site.
+# Every time a file changes on GitHub, Netlify runs the command below,
+# then puts whatever is in the "public" folder online.
+[build]
+  command = "python3 build.py"
+  publish = "public"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+# Keep the on-page copies of client articles out of Google,
+# so they never compete with the clients' own pages.
+[[headers]]
+  for = "/articles/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

@@ -1,0 +1,64 @@
+{
+  "brands": [
+    {
+      "name": "Empava",
+      "logo": "img/logos/empava.png",
+      "height": 35
+    },
+    {
+      "name": "The Tuttle Twins",
+      "logo": "img/logos/tuttle-twins.png",
+      "height": 41
+    },
+    {
+      "name": "BrightStar Care",
+      "logo": "img/logos/brightstar-care.png",
+      "height": 29
+    },
+    {
+      "name": "Chiarella",
+      "logo": "img/logos/chiarella.png",
+      "height": 40
+    },
+    {
+      "name": "SpareRoom",
+      "logo": "img/logos/spareroom.png",
+      "height": 31
+    },
+    {
+      "name": "Salt Lab",
+      "logo": "img/logos/saltlab.png",
+      "height": 30
+    },
+    {
+      "name": "Tripsm",
+      "logo": "img/logos/tripsm.png",
+      "height": 42
+    },
+    {
+      "name": "California Dog Kitchen",
+      "logo": "img/logos/california-dog-kitchen.png",
+      "height": 58
+    },
+    {
+      "name": "Leadfeeder",
+      "logo": "img/logos/leadfeeder.png",
+      "height": 30
+    },
+    {
+      "name": "Code Capsules",
+      "logo": "img/logos/code-capsules.png",
+      "height": 39
+    },
+    {
+      "name": "Cypress Hemp",
+      "logo": "img/logos/cypress-hemp.png",
+      "height": 38
+    },
+    {
+      "name": "Ivy Cup",
+      "logo": "img/logos/ivy-cup.png",
+      "height": 50
+    }
+  ]
+}

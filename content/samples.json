@@ -1,0 +1,394 @@
+{
+  "sections": [
+    {
+      "id": "youtube",
+      "name": "YouTube scripts",
+      "color": "pink",
+      "intro": "Long-form, research-heavy scripts built for retention. View counts as of December 2026."
+    },
+    {
+      "id": "blog",
+      "name": "Blog and SEO content",
+      "color": "green",
+      "intro": "Search-led articles and buyer's guides for brands in home, pets, property, tech and ecommerce."
+    },
+    {
+      "id": "copy",
+      "name": "Copywriting",
+      "color": "blue",
+      "intro": "Product and collection pages, sales scripts, landing pages and advertorials. Spec pieces are marked."
+    },
+    {
+      "id": "travel",
+      "name": "Travel and destinations",
+      "color": "pink",
+      "intro": "Destination guides written to rank and to help readers plan."
+    },
+    {
+      "id": "health",
+      "name": "Health and wellness",
+      "color": "green",
+      "intro": "Clear, accurate health content backed by a medical degree."
+    },
+    {
+      "id": "history",
+      "name": "History and explainers",
+      "color": "blue",
+      "intro": "Narrative scripts that turn dense research into a story people stay for."
+    },
+    {
+      "id": "email",
+      "name": "Email marketing",
+      "color": "pink",
+      "intro": "Flow strategy, triggers, timing and every email, so each message has one job."
+    }
+  ],
+  "samples": [
+    {
+      "sec": "youtube",
+      "kind": "video",
+      "outlet": "100M channel",
+      "title": "10 Places On Earth You Are Not Allowed To Visit",
+      "desc": "A travel and mystery countdown, from Surtsey to North Sentinel Island.",
+      "pdf": "10-places-not-allowed-to-visit-script.pdf",
+      "yt": "N2_9m0VCnvk",
+      "stat": "945K views"
+    },
+    {
+      "sec": "youtube",
+      "kind": "video",
+      "outlet": "One Quarter channel",
+      "title": "What Happened To Pablo Escobar's $500 Billion Dollars",
+      "desc": "A true crime and wealth deep dive into where the cartel fortune went.",
+      "pdf": "pablo-escobar-500-billion-script.pdf",
+      "yt": "a4P-sCkOU-0",
+      "stat": "785K views"
+    },
+    {
+      "sec": "youtube",
+      "kind": "video",
+      "outlet": "Famous Entertainment channel",
+      "title": "Barron Trump: House Tour, $250 Million Palm Beach Mansion and More",
+      "desc": "A celebrity lifestyle script on Mar-a-Lago and the homes behind the name.",
+      "pdf": "barron-trump-house-tour-script.pdf",
+      "yt": "zqEy-XjfV1Q",
+      "stat": "658K views"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "Tuttle Twins",
+      "title": "A Complete Guide to Homeschooling in Colorado",
+      "desc": "Colorado's three legal pathways, assessments and graduation rules. One of 13 state guides I've written for Tuttle Twins.",
+      "url": "https://www.tuttletwins.com/blogs/blog/homeschooling-in-colorado",
+      "art": "colorado",
+      "motif": "doc"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "Empava",
+      "title": "Best Under Cabinet Range Hoods: A Guide to the Best Models",
+      "desc": "A buyer's guide for a kitchen appliance brand, built around how people actually cook.",
+      "url": "https://empava.com/blogs/new/best-under-cabinet-range-hood-a-comprehensive-guide-to-the-best-models-of-2024",
+      "art": "rangehood",
+      "motif": "hood"
+    },
+    {
+      "sec": "blog",
+      "kind": "pdf",
+      "outlet": "Spareroom",
+      "title": "Section 8 Housing Landlord Requirements",
+      "desc": "What US landlords need to know before accepting vouchers: inspections, rent rules and contracts.",
+      "pdf": "spareroom-section-8-landlord-requirements.pdf",
+      "img": "section8.jpg"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "California Dog Kitchen, on Just Simply Mom",
+      "title": "Best Fresh Dog Foods for Busy Moms",
+      "desc": "A guest post comparing fresh dog food brands for families short on time.",
+      "url": "https://justsimplymom.com/best-fresh-dog-foods/",
+      "img": "busymoms.jpg",
+      "art": "dogfood"
+    },
+    {
+      "sec": "blog",
+      "kind": "pdf",
+      "outlet": "Code Capsules",
+      "title": "The Best Heroku Alternatives for Managed App Hosting",
+      "desc": "A comparison guide with a table and FAQ for a cloud hosting platform. Portfolio version of a 2023 article.",
+      "pdf": "heroku-alternatives-blog.pdf",
+      "motif": "code"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "Empava",
+      "title": "Choosing and Installing a Garden Tub in Your Outdoor Space",
+      "desc": "A planning and installation guide for outdoor tubs, from sizing to placement.",
+      "url": "https://empava.com/blogs/new/the-ultimate-guide-to-choosing-and-installing-an-empava-garden-tub-in-your-outdoor-space",
+      "art": "gardentub",
+      "motif": "tub"
+    },
+    {
+      "sec": "blog",
+      "kind": "pdf",
+      "outlet": "Ridge Products Welding",
+      "title": "The Return of Metal Craftsmanship in Modern Home Design",
+      "desc": "A guest post on why custom metalwork is back in luxury homes.",
+      "pdf": "ridge-metal-craftsmanship-modern-homes.pdf",
+      "img": "ridge.jpg"
+    },
+    {
+      "sec": "blog",
+      "kind": "pdf",
+      "outlet": "California Dog Kitchen",
+      "title": "Why Your Family Dog Won't Stop Scratching",
+      "desc": "Causes of itchy skin in dogs and what to feed to help.",
+      "pdf": "dog-wont-stop-scratching.pdf",
+      "img": "scratching.jpg"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "Empava",
+      "title": "5 Wellness Benefits of Cold and Hot Plunge Therapy",
+      "desc": "From muscle recovery to mindfulness, written for a brand launching plunge tubs.",
+      "url": "https://empava.com/blogs/new/5-wellness-benefits-of-cold-hot-plunge-therapy-from-muscle-recovery-to-mindfulness",
+      "art": "plunge",
+      "motif": "plunge"
+    },
+    {
+      "sec": "blog",
+      "kind": "live",
+      "outlet": "Empava",
+      "title": "5 Kitchen Layouts and the Best Appliances for Each",
+      "desc": "Design-led content that matches layout types to the right appliances.",
+      "url": "https://empava.com/blogs/new/5-kitchen-layouts-and-the-best-appliances-for-each",
+      "art": "kitchen",
+      "motif": "kitchen"
+    },
+    {
+      "sec": "blog",
+      "kind": "pdf",
+      "outlet": "Chastita",
+      "title": "Chastity Cage Materials Compared: Metal vs Silicone vs Plastic",
+      "desc": "An adult wellness ecommerce guide that helps buyers choose safely by material.",
+      "pdf": "chastity-cage-materials-compared.pdf",
+      "motif": "doc"
+    },
+    {
+      "sec": "copy",
+      "kind": "live",
+      "outlet": "Chiarella",
+      "title": "Italian Sparkling Mineral Water product page",
+      "desc": "Benefits, origin story, mineral table and FAQ for a premium water brand's US launch.",
+      "url": "https://chiarella.com/products/italian-sparkling-mineral-water",
+      "art": "sparkling",
+      "motif": "bottle"
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Cypress Hemp",
+      "title": "CBG Products collection page",
+      "desc": "Collection page copy that explains a lesser-known cannabinoid and guides buyers to the right product.",
+      "pdf": "cypress-hemp-cbg-collection-page.pdf",
+      "img": "cypress.jpg"
+    },
+    {
+      "sec": "copy",
+      "kind": "live",
+      "outlet": "Chiarella",
+      "title": "Italian Still Mineral Water product page",
+      "desc": "The companion page, written for shoppers comparing still waters.",
+      "url": "https://chiarella.com/products/italian-still-mineral-water",
+      "art": "still",
+      "motif": "bottle"
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Wellness advertorial",
+      "title": "What If Your Period Routine Could Be Simpler?",
+      "desc": "An editorial-style advertorial that educates first, then sells.",
+      "pdf": "period-routine-advertorial.pdf",
+      "motif": "doc",
+      "spec": true
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Video sales letter",
+      "title": "Scale Your Ecom Brand: VSL script",
+      "desc": "A hook-led sales video script for six-figure online store owners.",
+      "pdf": "ecom-vsl-script.pdf",
+      "motif": "play"
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Leadfeeder",
+      "title": "Leadfeeder product overview",
+      "desc": "B2B SaaS product copy for website visitor tracking. Portfolio version of a 2021 page.",
+      "pdf": "leadfeeder-product-overview.pdf",
+      "motif": "code"
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Home office furniture",
+      "title": "Halden Rise: standing desk product page",
+      "desc": "Built around the questions careful buyers actually ask.",
+      "pdf": "halden-product-page-spec.pdf",
+      "motif": "desk",
+      "spec": true
+    },
+    {
+      "sec": "copy",
+      "kind": "pdf",
+      "outlet": "Online course",
+      "title": "Remote Writer Cohort: sales landing page",
+      "desc": "Turns doubt into enrolment with honest, specific promises.",
+      "pdf": "remote-writer-cohort-landing-page-spec.pdf",
+      "motif": "doc",
+      "spec": true
+    },
+    {
+      "sec": "travel",
+      "kind": "live",
+      "outlet": "Tripsm, Yunnan",
+      "title": "Dali Ancient City travel guide",
+      "desc": "Bai culture, Erhai Lake and the old town between Kunming and Lijiang.",
+      "url": "https://tripsm.com/yunnan/dali-ancient-city.html",
+      "art": "dali",
+      "motif": "mountain"
+    },
+    {
+      "sec": "travel",
+      "kind": "live",
+      "outlet": "Tripsm, Yunnan",
+      "title": "Lijiang Old Town: Everything You Need to Know",
+      "desc": "A UNESCO World Heritage town: when to visit, what to see and how to make the most of it.",
+      "url": "https://tripsm.com/yunnan/lijiang-old-town.html",
+      "art": "lijiang",
+      "motif": "mountain"
+    },
+    {
+      "sec": "travel",
+      "kind": "live",
+      "outlet": "Tripsm, Yunnan",
+      "title": "Shangri-La travel guide",
+      "desc": "Monasteries, mountain scenery and Tibetan culture in the Diqing prefecture capital.",
+      "url": "https://tripsm.com/yunnan/shangri-la.html",
+      "art": "shangrila",
+      "motif": "mountain"
+    },
+    {
+      "sec": "travel",
+      "kind": "pdf",
+      "outlet": "Student travel",
+      "title": "7 Best Things To Do in Lund, Sweden on a Student Budget",
+      "desc": "An affordable guide to one of Sweden's oldest university towns.",
+      "pdf": "lund-sweden-student-budget-guide.pdf",
+      "img": "lund.jpg"
+    },
+    {
+      "sec": "health",
+      "kind": "live",
+      "outlet": "SaltLab",
+      "title": "The Ultimate Guide to Magnesium Supplements",
+      "desc": "What magnesium does, signs of deficiency and how to choose a supplement, for an Australian wellness brand.",
+      "url": "https://saltlaboratory.com/blogs/blog/the-ultimate-guide-to-magnesium-supplements",
+      "art": "magnesium",
+      "motif": "drop"
+    },
+    {
+      "sec": "health",
+      "kind": "live",
+      "outlet": "BrightStar Care",
+      "title": "How Much Is Overnight Care for the Elderly",
+      "desc": "Awake versus standby care, local costs and how families can pay.",
+      "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-much-is-overnight-care-for-elderly/",
+      "art": "overnight",
+      "motif": "moon"
+    },
+    {
+      "sec": "health",
+      "kind": "live",
+      "outlet": "BrightStar Care",
+      "title": "BrightStar Care vs Right at Home Cleveland",
+      "desc": "A fair competitor comparison that helps families choose by level of care.",
+      "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/brightstar-care-vs-right-at-home-cleveland-choosing-the-right-in-home-care/",
+      "art": "vsrah",
+      "motif": "care"
+    },
+    {
+      "sec": "health",
+      "kind": "pdf",
+      "outlet": "BrightStar Care, brand video",
+      "title": "How to Get Home Care After Surgery",
+      "desc": "A short brand video script with scene directions.",
+      "pdf": "brightstar-home-care-after-surgery-script.pdf",
+      "motif": "play"
+    },
+    {
+      "sec": "history",
+      "kind": "pdf",
+      "outlet": "Ancient history",
+      "title": "24 Hours in the Life of a Roman Slave",
+      "desc": "A day in Roman servitude, from household labour to the road to freedom.",
+      "pdf": "24-hours-roman-slave-script.pdf",
+      "motif": "column"
+    },
+    {
+      "sec": "history",
+      "kind": "pdf",
+      "outlet": "World War II",
+      "title": "The Most Dangerous Man in Europe",
+      "desc": "Otto Skorzeny, the commando whose legend outgrew the war.",
+      "pdf": "most-dangerous-man-in-europe-script.pdf",
+      "motif": "doc"
+    },
+    {
+      "sec": "history",
+      "kind": "pdf",
+      "outlet": "Business history",
+      "title": "The Poor Refugee Who Invented Patek Philippe",
+      "desc": "How Antoni Patek built a watch house that nearly fell apart more than once.",
+      "pdf": "patek-philippe-refugee-script.pdf",
+      "motif": "watch"
+    },
+    {
+      "sec": "history",
+      "kind": "pdf",
+      "outlet": "Personal finance",
+      "title": "How Compounding Works (And Why Most People Only Get Half of It)",
+      "desc": "A finance explainer written for an investment channel.",
+      "pdf": "how-compounding-works-script.pdf",
+      "motif": "chart"
+    },
+    {
+      "sec": "email",
+      "kind": "pdf",
+      "outlet": "Ivy Cup, Omnisend",
+      "title": "Welcome and abandoned cart flows",
+      "desc": "3.8% of automated sends led to an order, against a 0.56% median for similar stores (Dec 2026).",
+      "pdf": "ivy-cup-email-flows-case-study.pdf",
+      "motif": "mail",
+      "stat": "3.8% order rate"
+    },
+    {
+      "sec": "email",
+      "kind": "pdf",
+      "outlet": "SaaS onboarding",
+      "title": "Ledgerly: free trial onboarding sequence",
+      "desc": "Behaviour-based emails that adapt to what each trial user has done.",
+      "pdf": "ledgerly-onboarding-emails-spec.pdf",
+      "motif": "mail",
+      "spec": true
+    }
+  ]
+}
