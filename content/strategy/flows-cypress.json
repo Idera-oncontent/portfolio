@@ -1,0 +1,42 @@
+{
+ "brief": "Hemp buyers are curious but cautious, and the category is heavily regulated. My strategy was to be the clearest brand in the inbox: decode the cannabinoids, help each reader pick a format that fits their life, and make no medical claims. After the first order, replenishment emails are timed to when the bottle runs low, which is where repeat revenue comes from.",
+ "pills": [
+  "Education-first",
+  "Compliance-safe copy",
+  "Format matching",
+  "Timed replenishment",
+  "Subscription upsell"
+ ],
+ "notes": [
+  {
+   "a": "Email 1 · Welcome",
+   "l": "Tone",
+   "h": "Simplify the category",
+   "t": "The welcome names the alphabet soup of CBD, CBG and CBN as the problem, which positions the brand as the guide rather than another seller."
+  },
+  {
+   "a": "Email 2 · Education",
+   "l": "Trust",
+   "h": "Honest about the research",
+   "t": "Saying research is still early is required for compliance, and it also builds credibility. Readers trust the brand that doesn't overclaim."
+  },
+  {
+   "a": "Email 3 · Format match",
+   "l": "Decision",
+   "h": "Sell the routine, not the molecule",
+   "t": "Most people don't stick with supplements they find inconvenient. Matching format to lifestyle (control, forgetfulness, travel) turns the purchase into a habit."
+  },
+  {
+   "a": "Email 4 · Replenish",
+   "l": "Timing",
+   "h": "Arrive just before they run out",
+   "t": "Timed to roughly when a bottle runs low, the email feels helpful rather than salesy, and it offers a format switch so no one churns quietly."
+  },
+  {
+   "a": "Email 5 · Subscribe",
+   "l": "Retention",
+   "h": "Remove the fear of being locked in",
+   "t": "Subscriptions convert when cancelling looks easy. Putting skip-or-cancel in the main tiles answers the main objection before it's raised."
+  }
+ ]
+}

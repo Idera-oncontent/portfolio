@@ -1,0 +1,48 @@
+{
+ "brief": "Women don't put off buying a menstrual cup because they haven't heard of it. They hesitate over three fears: price, pain and whether it really works. So each email in the welcome series answers one fear, in the order they come up, and the discount only returns once the doubts are dealt with. The abandoned cart flow treats an empty checkout as nerves, not forgetfulness.",
+ "pills": [
+  "Objection sequencing",
+  "Offer up front, reminder last",
+  "Price reframe",
+  "Fear-naming",
+  "Reassurance over urgency"
+ ],
+ "notes": [
+  {
+   "a": "Email 1 · Welcome",
+   "l": "Promise",
+   "h": "Deliver the gift instantly",
+   "t": "People signed up for the code, so it's the first thing they see. Keeping that promise straight away builds the trust every later email relies on."
+  },
+  {
+   "a": "Email 2 · The money case",
+   "l": "Value",
+   "h": "Turn price into savings",
+   "t": "₦8,000 feels expensive next to one pack of pads. Showing the five-year maths turns the price into the reason to buy."
+  },
+  {
+   "a": "Email 3 · First-time fears",
+   "l": "Fear",
+   "h": "Say the scary part out loud",
+   "t": "Fear of insertion is the biggest barrier. Naming it, calling the learning curve normal and recommending a beginner model makes trying the cup feel safe. The FAQ tiles answer the two questions people are too shy to ask."
+  },
+  {
+   "a": "Email 4 · Last call",
+   "l": "Urgency",
+   "h": "Deadline plus a complete solution",
+   "t": "The reminder pairs a real deadline with the Starter Kit, so the reader feels fully equipped, not just rushed. The terms are stated plainly to avoid disappointment at checkout."
+  },
+  {
+   "a": "Email 5 · Cart reminder",
+   "l": "Recovery",
+   "h": "Assume hesitation, not forgetfulness",
+   "t": "For a first internal product, an abandoned cart usually means doubt. The email names the three usual questions instead of just repeating \"you left something behind\"."
+  },
+  {
+   "a": "Email 6 · Reassurance",
+   "l": "Human touch",
+   "h": "Offer a person, not a discount",
+   "t": "The second cart email offers real help choosing a size. For a personal product, a conversation is worth more than another code, and it protects the margin."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "brief": "In skincare, the biggest post-purchase risk is a customer who quits before results show, then leaves a bad review or never reorders. This flow manages expectations from the first email, coaches correct use, checks in before frustration sets in, and only asks for reviews and referrals once the customer has had four weeks to see a difference.",
+ "pills": [
+  "Expectation setting",
+  "Usage coaching",
+  "Segmented check-in",
+  "Review timing",
+  "Two-sided referral"
+ ],
+ "notes": [
+  {
+   "a": "Email 1 · Confirmation",
+   "l": "Expectations",
+   "h": "Set the timeline on day one",
+   "t": "A week-by-week timeline prevents the \"it doesn't work\" moment in week one. Customers who know what to expect stay patient."
+  },
+  {
+   "a": "Email 2 · Usage",
+   "l": "Coaching",
+   "h": "Fix the mistakes that kill results",
+   "t": "Poor results usually come from how a product is used. Three short fixes protect both the customer's skin and the brand's reviews."
+  },
+  {
+   "a": "Email 3 · Check-in",
+   "l": "Segmentation",
+   "h": "Let one click route the customer",
+   "t": "The check-in sorts customers into happy, unsure and unhappy. Happy customers move to the review ask; the others get help before they churn or complain publicly."
+  },
+  {
+   "a": "Email 4 · Review",
+   "l": "Timing",
+   "h": "Ask when results are visible",
+   "t": "Asking at day 28 instead of day 3 means reviews describe results, not unboxing. Inviting honest reviews also makes the whole review page more believable."
+  },
+  {
+   "a": "Email 5 · Referral",
+   "l": "Advocacy",
+   "h": "Make sharing feel generous",
+   "t": "Framing it as giving a friend 15% makes the customer feel generous rather than salesy, and the matching reward gives them a reason to do it."
+  }
+ ]
+}

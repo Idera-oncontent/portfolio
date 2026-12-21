@@ -402,22 +402,34 @@
    "sec": "email",
    "kind": "doc",
    "outlet": "Ivy Cup, Omnisend",
-   "title": "Welcome and abandoned cart flows",
-   "desc": "3.8% of automated sends led to an order, against a 0.56% median for similar stores (Dec 2026).",
+   "title": "Ivy Cup: welcome and abandoned cart flows",
+   "desc": "Six designed emails, ordered around the fears that stop women buying a first menstrual cup. The original flows hit a 3.8% order rate vs a 0.56% median.",
    "motif": "mail",
    "stat": "3.8% order rate",
-   "art": "ivyflows"
+   "img": "flows-ivy.jpg",
+   "art": "flows-ivy"
   },
   {
    "sec": "email",
    "kind": "doc",
-   "outlet": "SaaS onboarding",
-   "title": "Ledgerly: free trial onboarding sequence",
-   "desc": "Behaviour-based emails that adapt to what each trial user has done.",
+   "outlet": "Cypress Hemp",
+   "title": "Cypress Hemp: welcome and replenishment flows",
+   "desc": "Education-first emails for a regulated category: decode the cannabinoids, match the format, then make reordering effortless.",
    "motif": "mail",
    "spec": true,
-   "img": "ledgerly.jpg",
-   "art": "ledgerly"
+   "img": "../articles/media/cypress/01.jpg",
+   "art": "flows-cypress"
+  },
+  {
+   "sec": "email",
+   "kind": "doc",
+   "outlet": "Nuvé Skin (fictional)",
+   "title": "Nuvé Skin: post-purchase, review and referral flows",
+   "desc": "Keeps new skincare customers going until results show, then asks for reviews and referrals at the right moment.",
+   "motif": "mail",
+   "spec": true,
+   "img": "flows-nuve.jpg",
+   "art": "flows-nuve"
   }
  ]
 }
