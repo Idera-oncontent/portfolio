@@ -82,7 +82,8 @@
       "desc": "Colorado's three legal pathways, assessments and graduation rules. One of 13 state guides I've written for Tuttle Twins.",
       "url": "https://www.tuttletwins.com/blogs/blog/homeschooling-in-colorado",
       "art": "colorado",
-      "motif": "doc"
+      "motif": "doc",
+      "img": "../articles/media/colorado/01.jpg"
     },
     {
       "sec": "blog",
@@ -92,7 +93,8 @@
       "desc": "A buyer's guide for a kitchen appliance brand, built around how people actually cook.",
       "url": "https://empava.com/blogs/new/best-under-cabinet-range-hood-a-comprehensive-guide-to-the-best-models-of-2024",
       "art": "rangehood",
-      "motif": "hood"
+      "motif": "hood",
+      "img": "../articles/media/rangehood/01.jpg"
     },
     {
       "sec": "blog",
@@ -120,7 +122,8 @@
       "title": "The Best Heroku Alternatives for Managed App Hosting",
       "desc": "A comparison guide with a table and FAQ for a cloud hosting platform. Portfolio version of a 2023 article.",
       "pdf": "heroku-alternatives-blog.pdf",
-      "motif": "code"
+      "motif": "code",
+      "img": "code-capsules.jpg"
     },
     {
       "sec": "blog",
@@ -130,7 +133,8 @@
       "desc": "A planning and installation guide for outdoor tubs, from sizing to placement.",
       "url": "https://empava.com/blogs/new/the-ultimate-guide-to-choosing-and-installing-an-empava-garden-tub-in-your-outdoor-space",
       "art": "gardentub",
-      "motif": "tub"
+      "motif": "tub",
+      "img": "../articles/media/gardentub/01.jpg"
     },
     {
       "sec": "blog",
@@ -158,7 +162,8 @@
       "desc": "From muscle recovery to mindfulness, written for a brand launching plunge tubs.",
       "url": "https://empava.com/blogs/new/5-wellness-benefits-of-cold-hot-plunge-therapy-from-muscle-recovery-to-mindfulness",
       "art": "plunge",
-      "motif": "plunge"
+      "motif": "plunge",
+      "img": "../articles/media/plunge/01.jpg"
     },
     {
       "sec": "blog",
@@ -168,7 +173,8 @@
       "desc": "Design-led content that matches layout types to the right appliances.",
       "url": "https://empava.com/blogs/new/5-kitchen-layouts-and-the-best-appliances-for-each",
       "art": "kitchen",
-      "motif": "kitchen"
+      "motif": "kitchen",
+      "img": "../articles/media/kitchen/01.jpg"
     },
     {
       "sec": "blog",
@@ -177,7 +183,8 @@
       "title": "Chastity Cage Materials Compared: Metal vs Silicone vs Plastic",
       "desc": "An adult wellness ecommerce guide that helps buyers choose safely by material.",
       "pdf": "chastity-cage-materials-compared.pdf",
-      "motif": "doc"
+      "motif": "doc",
+      "img": "chastita.jpg"
     },
     {
       "sec": "copy",
@@ -187,7 +194,8 @@
       "desc": "Benefits, origin story, mineral table and FAQ for a premium water brand's US launch.",
       "url": "https://chiarella.com/products/italian-sparkling-mineral-water",
       "art": "sparkling",
-      "motif": "bottle"
+      "motif": "bottle",
+      "img": "chiarella.jpg"
     },
     {
       "sec": "copy",
@@ -206,7 +214,8 @@
       "desc": "The companion page, written for shoppers comparing still waters.",
       "url": "https://chiarella.com/products/italian-still-mineral-water",
       "art": "still",
-      "motif": "bottle"
+      "motif": "bottle",
+      "img": "chiarella.jpg"
     },
     {
       "sec": "copy",
@@ -216,7 +225,8 @@
       "desc": "An editorial-style advertorial that educates first, then sells.",
       "pdf": "period-routine-advertorial.pdf",
       "motif": "doc",
-      "spec": true
+      "spec": true,
+      "img": "advertorial.jpg"
     },
     {
       "sec": "copy",
@@ -225,7 +235,8 @@
       "title": "Scale Your Ecom Brand: VSL script",
       "desc": "A hook-led sales video script for six-figure online store owners.",
       "pdf": "ecom-vsl-script.pdf",
-      "motif": "play"
+      "motif": "play",
+      "img": "vsl.jpg"
     },
     {
       "sec": "copy",
@@ -234,7 +245,8 @@
       "title": "Leadfeeder product overview",
       "desc": "B2B SaaS product copy for website visitor tracking. Portfolio version of a 2021 page.",
       "pdf": "leadfeeder-product-overview.pdf",
-      "motif": "code"
+      "motif": "code",
+      "img": "leadfeeder.jpg"
     },
     {
       "sec": "copy",
@@ -264,7 +276,8 @@
       "desc": "Bai culture, Erhai Lake and the old town between Kunming and Lijiang.",
       "url": "https://tripsm.com/yunnan/dali-ancient-city.html",
       "art": "dali",
-      "motif": "mountain"
+      "motif": "mountain",
+      "img": "dali.jpg"
     },
     {
       "sec": "travel",
@@ -274,7 +287,8 @@
       "desc": "A UNESCO World Heritage town: when to visit, what to see and how to make the most of it.",
       "url": "https://tripsm.com/yunnan/lijiang-old-town.html",
       "art": "lijiang",
-      "motif": "mountain"
+      "motif": "mountain",
+      "img": "lijiang.jpg"
     },
     {
       "sec": "travel",
@@ -284,7 +298,8 @@
       "desc": "Monasteries, mountain scenery and Tibetan culture in the Diqing prefecture capital.",
       "url": "https://tripsm.com/yunnan/shangri-la.html",
       "art": "shangrila",
-      "motif": "mountain"
+      "motif": "mountain",
+      "img": "shangrila.jpg"
     },
     {
       "sec": "travel",
@@ -303,7 +318,8 @@
       "desc": "What magnesium does, signs of deficiency and how to choose a supplement, for an Australian wellness brand.",
       "url": "https://saltlaboratory.com/blogs/blog/the-ultimate-guide-to-magnesium-supplements",
       "art": "magnesium",
-      "motif": "drop"
+      "motif": "drop",
+      "img": "saltlab.jpg"
     },
     {
       "sec": "health",
@@ -313,7 +329,8 @@
       "desc": "Awake versus standby care, local costs and how families can pay.",
       "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-much-is-overnight-care-for-elderly/",
       "art": "overnight",
-      "motif": "moon"
+      "motif": "moon",
+      "img": "../articles/media/overnight/01.jpg"
     },
     {
       "sec": "health",
@@ -323,7 +340,8 @@
       "desc": "A fair competitor comparison that helps families choose by level of care.",
       "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/brightstar-care-vs-right-at-home-cleveland-choosing-the-right-in-home-care/",
       "art": "vsrah",
-      "motif": "care"
+      "motif": "care",
+      "img": "../articles/media/vsrah/01.jpg"
     },
     {
       "sec": "health",
@@ -332,7 +350,8 @@
       "title": "How to Get Home Care After Surgery",
       "desc": "A short brand video script with scene directions.",
       "pdf": "brightstar-home-care-after-surgery-script.pdf",
-      "motif": "play"
+      "motif": "play",
+      "img": "surgery.jpg"
     },
     {
       "sec": "history",
@@ -341,7 +360,8 @@
       "title": "24 Hours in the Life of a Roman Slave",
       "desc": "A day in Roman servitude, from household labour to the road to freedom.",
       "pdf": "24-hours-roman-slave-script.pdf",
-      "motif": "column"
+      "motif": "column",
+      "img": "roman.jpg"
     },
     {
       "sec": "history",
@@ -350,7 +370,8 @@
       "title": "The Most Dangerous Man in Europe",
       "desc": "Otto Skorzeny, the commando whose legend outgrew the war.",
       "pdf": "most-dangerous-man-in-europe-script.pdf",
-      "motif": "doc"
+      "motif": "doc",
+      "img": "skorzeny.jpg"
     },
     {
       "sec": "history",
@@ -359,7 +380,8 @@
       "title": "The Poor Refugee Who Invented Patek Philippe",
       "desc": "How Antoni Patek built a watch house that nearly fell apart more than once.",
       "pdf": "patek-philippe-refugee-script.pdf",
-      "motif": "watch"
+      "motif": "watch",
+      "img": "patek.jpg"
     },
     {
       "sec": "history",
@@ -368,7 +390,8 @@
       "title": "How Compounding Works (And Why Most People Only Get Half of It)",
       "desc": "A finance explainer written for an investment channel.",
       "pdf": "how-compounding-works-script.pdf",
-      "motif": "chart"
+      "motif": "chart",
+      "img": "compounding.jpg"
     },
     {
       "sec": "email",
@@ -388,7 +411,8 @@
       "desc": "Behaviour-based emails that adapt to what each trial user has done.",
       "pdf": "ledgerly-onboarding-emails-spec.pdf",
       "motif": "mail",
-      "spec": true
+      "spec": true,
+      "img": "ledgerly.jpg"
     }
   ]
 }
