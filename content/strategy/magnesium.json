@@ -1,0 +1,36 @@
+{
+ "brief": "Supplement buyers arrive confused and slightly sceptical. I wrote this guide to answer their real questions in the order they ask them: what magnesium does, whether they might be low, what it can help with, and how to choose. The tone is clinical but warm, and claims stay within what the evidence supports, which matters for trust and for search quality.",
+ "pills": [
+  "Question-order structure",
+  "Symptom recognition",
+  "Evidence-careful claims",
+  "Buyer education",
+  "YMYL standards"
+ ],
+ "notes": [
+  {
+   "a": "Magnesium supplements are quickly",
+   "l": "Hook",
+   "h": "Meet the confusion head-on",
+   "t": "Opening on the confusion around magnesium tells readers this guide will sort it out. People researching health products want clarity before persuasion."
+  },
+  {
+   "a": "Signs of Magnesium Deficiency",
+   "l": "Recognition",
+   "h": "Let readers find themselves",
+   "t": "Cramps, headaches, poor sleep: listing familiar symptoms lets readers recognise themselves, which turns general information into personal relevance."
+  },
+  {
+   "a": "Benefits of Magnesium",
+   "l": "Benefits",
+   "h": "Benefits tied to real concerns",
+   "t": "Each benefit maps to a reason people actually buy, like period cramps or stress. Framing benefits around the reader's goals rather than the mineral's chemistry keeps them reading."
+  },
+  {
+   "a": "Understanding Magnesium",
+   "l": "Authority",
+   "h": "Teach before you sell",
+   "t": "A plain explanation of what magnesium does early on signals expertise. Health content is held to a higher trust standard by readers and by Google, so the teaching comes first."
+  }
+ ]
+}

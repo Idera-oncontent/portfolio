@@ -1,0 +1,42 @@
+{
+ "brief": "Parents researching homeschooling in Colorado are nervous about getting the law wrong. The state is unusual because it has three legal routes, so the piece leads with that and walks through each one before the shared requirements. The goal was a page a parent could bookmark and use as their checklist, which is also what earns links and rankings in this niche.",
+ "pills": [
+  "Compliance anxiety",
+  "Three-path structure",
+  "Checklist utility",
+  "State-specific SEO",
+  "Scannable headings"
+ ],
+ "notes": [
+  {
+   "a": "Most states give parents",
+   "l": "Hook",
+   "h": "Lead with what makes Colorado different",
+   "t": "Opening on the three pathways tells parents straight away that this guide is specific to them, not a generic homeschooling article with a state name added."
+  },
+  {
+   "a": "The Three Legal Pathways",
+   "l": "Structure",
+   "h": "Choice before rules",
+   "t": "Parents first need to know which route they're on. Putting the options first means every requirement after it makes sense in context."
+  },
+  {
+   "a": "Notice of Intent",
+   "l": "Clarity",
+   "h": "One requirement, one heading",
+   "t": "Each legal duty gets its own short section, so a worried parent can find the answer to \"what do I file and when\" in seconds."
+  },
+  {
+   "a": "Assessments: What Colorado",
+   "l": "Reassurance",
+   "h": "Defuse the scariest topic",
+   "t": "Testing is where parents fear failing their child. I explain what counts and what happens if there are concerns, so the reader feels prepared rather than judged."
+  },
+  {
+   "a": "Curriculum: Your Choice",
+   "l": "Close",
+   "h": "End on freedom",
+   "t": "After the rules comes the good news: the curriculum is theirs to choose. Ending on autonomy leaves the reader confident to start."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "brief": "Comparison pages about your own brand read as advertising unless they're genuinely fair. I wrote this one so a family could use it even if they chose the competitor: same criteria for both, reviews quoted for both, and a clear explanation of what makes BrightStar different (its RN-led model) rather than claims that it's simply better.",
+ "pills": [
+  "Fair comparison",
+  "Shared criteria",
+  "RN-led differentiator",
+  "Social proof",
+  "Decision framework"
+ ],
+ "notes": [
+  {
+   "a": "Families in the Greater Cleveland",
+   "l": "Hook",
+   "h": "Acknowledge the shortlist",
+   "t": "Families comparing agencies have usually narrowed it to two. Opening there meets them at their exact decision point."
+  },
+  {
+   "a": "Comparing Services",
+   "l": "Fairness",
+   "h": "Same yardstick for both",
+   "t": "Using identical criteria for both agencies is what makes the page credible. Readers can tell when a comparison is rigged, and they leave."
+  },
+  {
+   "a": "The RN-Led Model",
+   "l": "Differentiator",
+   "h": "Sell the difference, not superiority",
+   "t": "Instead of saying BrightStar is better, I explain what nurse-led care means for the family. A concrete difference persuades more than a claim."
+  },
+  {
+   "a": "What Families Say",
+   "l": "Proof",
+   "h": "Let reviews carry the weight",
+   "t": "Real reviews for both agencies give the reader evidence instead of opinion. Third-party voices are what anxious buyers trust most."
+  },
+  {
+   "a": "Choosing the Right Agency",
+   "l": "Close",
+   "h": "Hand them a decision tool",
+   "t": "Ending with questions to ask any agency puts the reader in control. Helping them decide well is what makes them trust the brand that helped."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "brief": "B2B buyers want to know what software does, how it fits their stack and whether it's worth a trial. For Leadfeeder I wrote a scannable overview: a one-line value proposition, an at-a-glance summary, how it works, features framed as outcomes, who it's for and FAQs that remove adoption friction.",
+ "pills": [
+  "Scannable B2B",
+  "Outcome-led features",
+  "Integration proof",
+  "Ideal customer",
+  "Trial CTA"
+ ],
+ "notes": [
+  {
+   "a": "At a glance",
+   "l": "Skimmers",
+   "h": "Summary for the committee",
+   "t": "B2B decisions involve several people. An at-a-glance block gives each of them the core story in seconds."
+  },
+  {
+   "a": "How Leadfeeder works",
+   "l": "Clarity",
+   "h": "Explain the mechanism simply",
+   "t": "Three plain steps make the product easy to picture. Buyers who can explain it internally are more likely to champion it."
+  },
+  {
+   "a": "CRM integration",
+   "l": "Fit",
+   "h": "Show it fits their stack",
+   "t": "Integrations answer \"will this work with what we use?\", one of the biggest blockers in B2B software."
+  },
+  {
+   "a": "Who it",
+   "l": "Qualification",
+   "h": "Help the right buyer self-select",
+   "t": "Naming roles and use cases lets the right teams recognise themselves and filters out poor-fit trials."
+  },
+  {
+   "a": "Frequently asked questions",
+   "l": "Objections",
+   "h": "Remove adoption friction",
+   "t": "The FAQs cover privacy and setup, which are the questions that stall a trial in procurement."
+  }
+ ]
+}

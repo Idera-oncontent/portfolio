@@ -1,0 +1,36 @@
+{
+ "brief": "Students want to experience a place without spending much. For this Lund guide I focused on things that are free or cheap and genuinely interesting, giving each its own short section so a student can plan a day on a phone. It's now published on Daily Scandinavian.",
+ "pills": [
+  "Budget angle",
+  "Student audience",
+  "Free first",
+  "Scannable list",
+  "Local facts"
+ ],
+ "notes": [
+  {
+   "a": "In the southern region",
+   "l": "Hook",
+   "h": "Place it on the map",
+   "t": "Many readers don't know where Lund is. Placing it near Malmö orients them and makes the city feel reachable."
+  },
+  {
+   "a": "Facts About The City",
+   "l": "Context",
+   "h": "Quick facts build interest",
+   "t": "A few facts about age and the university give students a reason to care before the list begins."
+  },
+  {
+   "a": "Lund Cathedral",
+   "l": "Structure",
+   "h": "Lead with the icon",
+   "t": "The cathedral is the city's landmark, so it opens the list and proves the guide covers the essentials."
+  },
+  {
+   "a": "Botanical Garden",
+   "l": "Budget",
+   "h": "Highlight the free wins",
+   "t": "Free green spaces are exactly what a student budget needs. These entries deliver on the headline's promise."
+  }
+ ]
+}

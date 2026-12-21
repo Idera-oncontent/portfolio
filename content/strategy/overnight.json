@@ -1,0 +1,42 @@
+{
+ "brief": "Families searching for overnight care costs are usually in a crisis: a parent is wandering at night or falling. They want a number, then they want to know what it buys. I put the short answer first, explained the two types of overnight care that drive price, then helped them budget and pay. The brand earns its place by being the most useful page on the subject.",
+ "pills": [
+  "Answer first",
+  "Price transparency",
+  "Decision support",
+  "Local relevance",
+  "Featured-snippet ready"
+ ],
+ "notes": [
+  {
+   "a": "When a loved one begins",
+   "l": "Hook",
+   "h": "Start where the family is",
+   "t": "Wandering and bathroom falls are the moments that send families searching. Naming them shows I understand why they're here, which builds trust before any figures."
+  },
+  {
+   "a": "The Short Answer",
+   "l": "SEO",
+   "h": "Give the number up front",
+   "t": "Most cost pages bury the price. Putting a clear answer first serves the anxious reader and gives search engines a clean snippet to feature."
+  },
+  {
+   "a": "Awake Overnight Care vs",
+   "l": "Education",
+   "h": "Explain what drives the price",
+   "t": "Awake versus standby care is the main cost lever, and most families have never heard of it. Teaching this helps them choose the right care, not just the cheapest."
+  },
+  {
+   "a": "How Ohio Families Pay",
+   "l": "Objection",
+   "h": "Handle the money fear",
+   "t": "Cost is the biggest barrier. Covering payment options (insurance, VA benefits, private pay) moves the reader from \"we can't afford this\" to \"here's how\"."
+  },
+  {
+   "a": "Running the Numbers",
+   "l": "Utility",
+   "h": "Do the maths with them",
+   "t": "A worked budget makes the cost concrete and manageable. Readers who can picture the monthly figure are far closer to calling."
+  }
+ ]
+}

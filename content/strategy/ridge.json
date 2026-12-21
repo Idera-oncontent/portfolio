@@ -1,0 +1,36 @@
+{
+ "brief": "A guest post for a metal fabrication business targeting luxury homeowners. The goal was positioning: make professional metalwork feel like a mark of quality and show readers how to tell real craftsmanship from cheap work. Red and green flags turn the content into a hiring guide, which naturally points to the client.",
+ "pills": [
+  "Trend framing",
+  "Quality signals",
+  "Red and green flags",
+  "Expert positioning",
+  "Guest post SEO"
+ ],
+ "notes": [
+  {
+   "a": "Custom metal features",
+   "l": "Hook",
+   "h": "Frame it as a comeback",
+   "t": "Calling metalwork a revival gives luxury readers a reason to care now. Trends create urgency in a category that otherwise feels timeless."
+  },
+  {
+   "a": "What Separates Professional",
+   "l": "Education",
+   "h": "Teach them to judge quality",
+   "t": "Readers who know what good work looks like value it more and accept higher prices. Education raises the reader's standards, which favours the expert."
+  },
+  {
+   "a": "Red Flags When Hiring",
+   "l": "Risk",
+   "h": "Make cheap work feel risky",
+   "t": "Red flags tap loss aversion: nobody wants to pay twice. This section makes cutting corners feel expensive."
+  },
+  {
+   "a": "Green Flags",
+   "l": "Trust",
+   "h": "Describe the ideal hire",
+   "t": "The green flags describe a business like the client's without naming it. The reader draws the conclusion, which persuades more than a pitch."
+  }
+ ]
+}

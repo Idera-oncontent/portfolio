@@ -1,0 +1,36 @@
+{
+ "brief": "Owners of itchy dogs have usually tried everything. I wrote this for a dog food brand, leading with the late-night sound every owner of an itchy dog knows, then explaining food allergies as a likely cause, novel proteins as the fix, and a safe way to switch. The product arrives as the logical answer rather than an ad.",
+ "pills": [
+  "Sensory hook",
+  "Problem diagnosis",
+  "Mechanism explained",
+  "Transition plan",
+  "Soft product fit"
+ ],
+ "notes": [
+  {
+   "a": "Every dog owner",
+   "l": "Hook",
+   "h": "Open on a sound",
+   "t": "The jingle of a collar at night is something every owner of an itchy dog has lain awake listening to. A sensory detail creates instant recognition."
+  },
+  {
+   "a": "Why Food Makes Dogs Itch",
+   "l": "Mechanism",
+   "h": "Explain the why",
+   "t": "Owners who understand why food causes itching will believe the fix. The mechanism is what makes the recommendation credible."
+  },
+  {
+   "a": "What Actually Helps",
+   "l": "Solution",
+   "h": "Name the solution category first",
+   "t": "Novel proteins are introduced as an idea before any product. Selling the solution before the brand keeps the piece educational."
+  },
+  {
+   "a": "How to Make the Switch",
+   "l": "Utility",
+   "h": "Reduce the risk of trying",
+   "t": "A gradual switching plan answers the worry about upset stomachs and makes trying the food feel safe."
+  }
+ ]
+}

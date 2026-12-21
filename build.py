@@ -91,7 +91,7 @@ photo += (' </div>\n <div class="morechips" aria-hidden="true">'
           + ''.join(f'<div class="chip {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>' for c in under) + '</div>')
 
 logos = ''.join(f'<li><img src="{E(b["logo"])}" alt="{E(b["name"])}" style="height:{int(b.get("height", 40))}px" loading="lazy"></li>' for b in brands['brands'])
-data = [{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec')} for it in ITEMS]
+data = [{**{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec')}, 'st': (ROOT / 'content' / 'strategy' / f"{it.get('art')}.json").exists()} for it in ITEMS]
 nav = ''.join(f'<a href="#{s["id"]}">{E("Blog and SEO" if s["id"] == "blog" else s["name"].split(" and ")[0])}</a>' for s in SECTIONS)
 li = site['linkedin']
 
@@ -102,5 +102,8 @@ for key, val in {'NAV': nav, 'HEADLINE': E(site['headline']), 'INTRO': E(site['i
                  'LINKEDIN_SHORT': E(li.split('://')[-1].replace('www.', '', 1)),
                  'DATA': json.dumps(data, ensure_ascii=False).replace('</', '<\\/'), 'COUNT': count}.items():
     page = page.replace('{{' + key + '}}', val)
+import shutil
+sd=ROOT/'public'/'strategy'
+shutil.rmtree(sd,ignore_errors=True);shutil.copytree(ROOT/'content'/'strategy',sd)
 (ROOT / 'public' / 'index.html').write_text(page, encoding='utf-8')
 print(f'Built public/index.html with {count} samples')

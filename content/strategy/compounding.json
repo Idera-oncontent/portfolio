@@ -1,0 +1,42 @@
+{
+ "brief": "Finance explainers lose people at the first formula. I built this one around a simple story, two friends each given $200,000, and used it to introduce four engines of compounding one at a time. Every concept is tied back to the friends, so the viewer always knows why the number matters.",
+ "pills": [
+  "Story-led explainer",
+  "One variable at a time",
+  "Concrete numbers",
+  "Callback ending",
+  "Channel CTA"
+ ],
+ "notes": [
+  {
+   "a": "If I gave you $200,000",
+   "l": "Hook",
+   "h": "Make it personal and competitive",
+   "t": "Giving the viewer and their best friend the same money and asking who ends up richer turns an abstract topic into a contest. Everyone wants to know if they'd win."
+  },
+  {
+   "a": "The Baseline",
+   "l": "Clarity",
+   "h": "Set a baseline before adding complexity",
+   "t": "Stocks alone are the control. Every engine after it is measured against this, so the viewer can see what each one adds."
+  },
+  {
+   "a": "Engine Three: Leverage",
+   "l": "Teaching",
+   "h": "Introduce risk where it's honest",
+   "t": "Leverage is where compounding gets dangerous, so this is where I slow down. Honesty about risk keeps the channel credible with an audience that has seen too much hype."
+  },
+  {
+   "a": "SO What",
+   "l": "Objection",
+   "h": "Answer the doubt out loud",
+   "t": "Smart viewers are already thinking \"there must be a catch\". Naming it before they do keeps them watching instead of leaving to argue in the comments."
+  },
+  {
+   "a": "Back To You",
+   "l": "Close",
+   "h": "Return to the friends",
+   "t": "The ending loops back to the opening contest, so the lesson lands as a story resolving rather than a summary."
+  }
+ ]
+}

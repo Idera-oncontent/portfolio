@@ -1,0 +1,36 @@
+{
+ "brief": "A spec product page for a standing desk, built around the two questions careful buyers really ask: will it wobble, and will I actually stand? Instead of opening with specs, the page answers those fears in order, then gives the specs that matter, a fit check, reviews and an FAQ.",
+ "pills": [
+  "Objection-first",
+  "Fear of wobble",
+  "Habit psychology",
+  "Fit check",
+  "Spec piece"
+ ],
+ "notes": [
+  {
+   "a": "Above the fold",
+   "l": "Hook",
+   "h": "Answer the doubt in the headline",
+   "t": "The hero speaks to stability straight away, because that's what every buyer has read in bad reviews of other desks."
+  },
+  {
+   "a": "Section 1: The wobble",
+   "l": "Objection",
+   "h": "Tackle the top fear first",
+   "t": "Wobble is the main reason standing desks get returned. Addressing it first keeps the sceptical buyer on the page."
+  },
+  {
+   "a": "Section 2: Will you",
+   "l": "Psychology",
+   "h": "Sell the habit, not the desk",
+   "t": "Most people worry they'll stop standing after a week. Helping them picture a sustainable habit sells the desk better than any motor spec."
+  },
+  {
+   "a": "Section 4: Fit check",
+   "l": "Confidence",
+   "h": "Let them check it fits",
+   "t": "A quick fit check reduces the fear of a bulky return, the last practical barrier before buying."
+  }
+ ]
+}

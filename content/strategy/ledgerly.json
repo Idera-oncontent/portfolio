@@ -1,0 +1,36 @@
+{
+ "brief": "Free-trial onboarding fails when every user gets the same emails. For this spec invoicing app, the flow branches on behaviour: users who haven't sent an invoice get a nudge, users who have see their own numbers. Each email aims at one action that predicts conversion.",
+ "pills": [
+  "Behaviour-based",
+  "Activation metric",
+  "Branching flow",
+  "Personal data",
+  "Trial-end urgency"
+ ],
+ "notes": [
+  {
+   "a": "Flow map",
+   "l": "Logic",
+   "h": "Design around one activation event",
+   "t": "Sending the first invoice is the moment users see value, so the whole flow is built to get them there."
+  },
+  {
+   "a": "Email 2: The nudge",
+   "l": "Activation",
+   "h": "Only nudge those who need it",
+   "t": "This email goes only to users who haven't invoiced yet. Relevant emails get opened; generic ones get ignored."
+  },
+  {
+   "a": "Email 4B: Their numbers",
+   "l": "Ownership",
+   "h": "Show them their own results",
+   "t": "Active users see what they've already invoiced. Their own data creates a sense of ownership they won't want to lose."
+  },
+  {
+   "a": "Email 5: Trial ends",
+   "l": "Urgency",
+   "h": "Make the deadline about loss",
+   "t": "The trial ending is framed as losing what they've set up, using loss aversion rather than a hard sell."
+  }
+ ]
+}

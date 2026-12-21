@@ -1,0 +1,30 @@
+{
+ "brief": "Shangri-La's name carries romance, but readers need to know what is actually there. I led with the curiosity of the name, then gave a wide menu of experiences (lakes, monasteries, festivals, rafting) to appeal to different travellers, and finished with weather and transport, the questions that decide whether a trip happens.",
+ "pills": [
+  "Name-led curiosity",
+  "Activity menu",
+  "Varied traveller types",
+  "Practical close",
+  "Tour-led conversion"
+ ],
+ "notes": [
+  {
+   "a": "Have you ever heard",
+   "l": "Hook",
+   "h": "Use the name's mystique",
+   "t": "Opening with the famous name draws on its mythical associations and makes readers curious about the real place."
+  },
+  {
+   "a": "Explore the Ancient Monasteries",
+   "l": "Culture",
+   "h": "Anchor in Tibetan culture",
+   "t": "Cultural experiences give the destination depth beyond scenery and attract travellers who want meaning."
+  },
+  {
+   "a": "How to Get to Shangri-La",
+   "l": "Logistics",
+   "h": "Answer the deciding question",
+   "t": "Access is often what decides whether a remote trip happens. Covering it removes the final barrier."
+  }
+ ]
+}

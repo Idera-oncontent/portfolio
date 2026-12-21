@@ -1,0 +1,42 @@
+{
+ "brief": "A video sales letter for six-figure ecommerce owners who've been told to spend more on ads. I followed a classic direct-response arc (hook, agitation, mistakes, mechanism, proof, offer, guarantee, urgency) but kept the language plain and specific so it sounds like a peer, not a guru.",
+ "pills": [
+  "Direct-response arc",
+  "Pattern interrupt",
+  "Named mechanism",
+  "Risk reversal",
+  "Urgency"
+ ],
+ "notes": [
+  {
+   "a": "If your store is doing six figures",
+   "l": "Hook",
+   "h": "Call out the exact viewer",
+   "t": "Naming revenue level and the advice they've been given makes the right viewer stop and the wrong one leave, which is what a VSL should do."
+  },
+  {
+   "a": "3. The three mistakes",
+   "l": "Agitation",
+   "h": "Make the problem specific",
+   "t": "Three named mistakes give the viewer something to recognise in their own business. Specific problems make the solution feel necessary."
+  },
+  {
+   "a": "4. The mechanism",
+   "l": "Mechanism",
+   "h": "Give the solution a name",
+   "t": "A named framework makes the offer feel like a new opportunity rather than more of what's already failed them."
+  },
+  {
+   "a": "7. Who it",
+   "l": "Risk",
+   "h": "Disqualify and guarantee",
+   "t": "Saying who it's not for builds credibility, and the guarantee removes the risk of saying yes."
+  },
+  {
+   "a": "8. Urgency",
+   "l": "Close",
+   "h": "Give a reason to act now",
+   "t": "A clear call to action with a real deadline turns interest into a decision today."
+  }
+ ]
+}

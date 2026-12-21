@@ -1,0 +1,42 @@
+{
+ "brief": "Developers searching for Heroku alternatives are mid-migration and sceptical of vendor content. Written for Code Capsules, the piece had to rank for a competitive comparison term while staying honest enough that engineers trust it. I explained the category first, gave Heroku credit where due, compared six options on shared criteria and let Code Capsules compete on its merits.",
+ "pills": [
+  "Bottom-funnel SEO",
+  "Developer trust",
+  "Fair comparison",
+  "Comparison table",
+  "FAQ schema"
+ ],
+ "notes": [
+  {
+   "a": "What is Heroku?",
+   "l": "Foundation",
+   "h": "Define terms for the whole funnel",
+   "t": "Not every reader is senior. Short definitions of Heroku and PaaS help newer developers and give the page coverage for related searches."
+  },
+  {
+   "a": "Why developers look",
+   "l": "Empathy",
+   "h": "Name the reasons they're leaving",
+   "t": "Pricing changes and limits are why people search. Naming them shows I understand the reader's situation, which earns the right to recommend."
+  },
+  {
+   "a": "Strengths",
+   "l": "Credibility",
+   "h": "Praise the incumbent",
+   "t": "Acknowledging Heroku's strengths is what makes the criticism believable. Developers distrust pages that trash a competitor."
+  },
+  {
+   "a": "Six Heroku alternatives",
+   "l": "Structure",
+   "h": "Same criteria for every option",
+   "t": "Every alternative is assessed the same way, so the reader can compare like for like. That consistency is also what makes a comparison table possible."
+  },
+  {
+   "a": "Code Capsules",
+   "l": "Positioning",
+   "h": "Client first, not loudest",
+   "t": "Code Capsules leads the list but is described with the same restraint as the others. In technical content, understatement sells better than hype."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "brief": "A spec landing page for a writing programme, aimed at people burned by courses that overpromised. The strategy is honest specificity: name the doubt, show what actually changes, say who it's not for and make promises small enough to believe.",
+ "pills": [
+  "Doubt-led",
+  "Honest promises",
+  "Who it's not for",
+  "Specific outcomes",
+  "Spec piece"
+ ],
+ "notes": [
+  {
+   "a": "Section 1: The problem",
+   "l": "Empathy",
+   "h": "Say what they've been through",
+   "t": "Readers have tried courses that didn't work. Naming that experience earns trust before any pitch."
+  },
+  {
+   "a": "Section 2: What changes",
+   "l": "Outcome",
+   "h": "Specific, believable change",
+   "t": "Concrete outcomes replace vague dreams. Specific promises feel achievable, which is what a sceptical buyer needs."
+  },
+  {
+   "a": "Section 4: Who it",
+   "l": "Qualification",
+   "h": "Turn people away on purpose",
+   "t": "Saying who it isn't for raises trust with those it is for, and lowers refunds."
+  },
+  {
+   "a": "Final call to action",
+   "l": "Close",
+   "h": "Make the next step small",
+   "t": "The final ask is low-commitment, which suits buyers who are interested but still guarded."
+  }
+ ]
+}
