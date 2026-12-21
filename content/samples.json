@@ -258,7 +258,7 @@
    "motif": "desk",
    "spec": true,
    "art": "halden",
-   "img": "img/halden.jpg"
+   "img": "halden.jpg"
   },
   {
    "sec": "copy",
@@ -269,7 +269,7 @@
    "motif": "doc",
    "spec": true,
    "art": "remotewriter",
-   "img": "img/remotewriter.jpg"
+   "img": "remotewriter.jpg"
   },
   {
    "sec": "travel",
