@@ -1,6 +1,11 @@
 {
   "brands": [
     {
+      "name": "Indeed Canada",
+      "logo": "img/logos/indeed.png",
+      "height": 34
+    },
+    {
       "name": "Empava",
       "logo": "img/logos/empava.png",
       "height": 35
