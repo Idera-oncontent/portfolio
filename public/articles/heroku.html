@@ -1,0 +1,47 @@
+<p><strong>Client:</strong> Code Capsules (cloud hosting platform) <strong>Format:</strong> SEO blog post, comparison guide <strong>Target query:</strong> Heroku alternatives <strong>Note:</strong> Portfolio version, edited from the original 2023 article.</p>
+<h2>Managed App Hosting</h2>
+<p>Heroku made app deployment simple for a generation of developers. You push code, Heroku handles the servers, and your app is live. But since Heroku ended its free plans in November 2022, and as apps grow past what its pricing comfortably supports, many teams have started looking elsewhere. This guide explains what Heroku does, why developers switch, and how six alternatives compare on pricing model, features and trade-offs.</p>
+<h2>What is Heroku?</h2>
+<p>Heroku is a cloud platform that lets developers deploy, run and scale applications without managing servers. It launched in 2007, runs on Amazon Web Services (AWS), and has been owned by Salesforce since 2010. Developers deploy code to lightweight containers called dynos, and Heroku takes care of the operating system, networking and scaling underneath. Companies of every size use it, from startups shipping their first product to large brands running customer-facing apps.</p>
+<h2>What is PaaS?</h2>
+<p>Platform as a Service (PaaS) is a cloud model that gives developers a ready-made environment for building and running apps. The provider manages the operating system, runtime, databases and servers. The developer manages only the code. The main benefit is speed: teams ship without hiring infrastructure specialists. The main trade-offs are less control over the underlying setup and the risk of depending heavily on one vendor.</p>
+<h2>Why developers look for Heroku alternatives</h2>
+<p>Most teams that switch cite one or more of these reasons:</p>
+<ul><li>Cost at scale. Heroku is affordable for small apps, but costs rise quickly as you add dynos, databases and add-ons.</li><li>No free plan. Heroku ended its free dynos and free data services on November 28, 2022, which removed the easiest way to test and host side projects.</li><li>Limited control. Teams that need custom networking, specific regions or fine-grained configuration often find Heroku too restrictive.</li><li>Performance for heavy workloads. CPU-intensive apps and high-traffic services can hit limits that other platforms handle more cheaply.</li></ul>
+<h2>Heroku&#x27;s strengths and weaknesses</h2>
+<h3>Strengths</h3>
+<ul><li>Fast setup and deployment with very little configuration</li><li>A large marketplace of add-ons for databases, logging, monitoring and caching</li><li>Simple horizontal scaling by adding dynos</li></ul>
+<h3>Weaknesses</h3>
+<ul><li>Higher cost than most alternatives as usage grows, with extra charges for add-ons</li><li>An ephemeral filesystem, so persistent data has to live in a separate database or storage service</li><li>A proprietary workflow that can make migrating away harder later</li></ul>
+<h2>Six Heroku alternatives compared</h2>
+<h3>Code Capsules</h3>
+<p>Code Capsules is a PaaS built for developers who want Heroku&#x27;s simplicity at a lower cost. It hosts frontend, backend and database &quot;capsules&quot; side by side, supports Node.js, Python, Ruby and other common stacks, and deploys directly from GitHub. Its managed data services cover hosting and monitoring for databases without separate setup.</p>
+<h3>AWS Elastic Beanstalk</h3>
+<p>Elastic Beanstalk deploys and scales web apps on AWS infrastructure. It suits teams already using AWS, since it connects directly to other AWS services. It asks for more technical knowledge than Heroku, and costs can be harder to predict.</p>
+<h3>Google App Engine</h3>
+<p>App Engine is Google Cloud&#x27;s managed app platform, with automatic scaling and tight integration with other Google Cloud services. Setup and configuration can be more complex than Heroku, and some runtimes limit which libraries you can use.</p>
+<h3>DigitalOcean App Platform</h3>
+<p>DigitalOcean&#x27;s App Platform is known for a clean interface and predictable pricing. It&#x27;s a strong fit for small and mid-sized apps, with fewer advanced options than the large cloud providers.</p>
+<h3>Microsoft Azure App Service</h3>
+<p>Azure App Service offers flexible plans and deep customization, and it fits naturally into organizations already using Microsoft tools. Its breadth comes with a steeper learning curve.</p>
+<h3>Cloud Foundry</h3>
+<p>Cloud Foundry is an open-source platform that teams can run on their own infrastructure or through a commercial provider. It offers a high degree of control, but it takes more expertise to set up and maintain.</p>
+<h2>Comparison table</h2>
+<h3>Platform</h3>
+<h3>Pricing model</h3>
+<h3>Best for</h3>
+<h3>Main trade-off</h3>
+<p>Code Capsules Plans based on resource usage Teams wanting Heroku-style simplicity at lower cost Smaller ecosystem than the major clouds</p>
+<p>AWS Elastic Beanstalk Pay for underlying AWS resources Teams already on AWS More setup knowledge required Google App Engine Pay as you go Teams on Google Cloud More complex configuration DigitalOcean App Platform Fixed monthly tiers Small and mid-sized apps Fewer advanced options Azure App Service Tiered plans Microsoft-centric organizations Steeper learning curve</p>
+<p>Cloud Foundry Open source, or through a provider Teams needing full control Harder to set up and maintain</p>
+<h2>Frequently asked questions</h2>
+<h3>Is Heroku still free?</h3>
+<p>No. Heroku ended its free dynos, free Heroku Postgres and free Heroku Data for Redis plans on November 28, 2022. Its lowest-cost plans are now paid.</p>
+<h3>What is the closest alternative to Heroku?</h3>
+<p>For a similar push-to-deploy experience, Code Capsules and DigitalOcean App Platform are the closest matches. Both handle servers for you and deploy straight from a Git repository.</p>
+<h3>Which Heroku alternative is best for teams already using AWS?</h3>
+<p>AWS Elastic Beanstalk. It runs on the same infrastructure your other AWS services use, so networking, permissions and billing stay in one place.</p>
+<h3>Is it hard to migrate off Heroku?</h3>
+<p>Most apps that follow standard practices (environment variables for configuration, a separate managed database) can move in a few days. Apps that rely on Heroku-specific add-ons take longer, because each add-on needs a replacement.</p>
+<h2>Choosing the right platform</h2>
+<p>The best Heroku alternative depends on where your team already works and how much control you need. If you want the same simplicity at a lower cost, start with Code Capsules. If you&#x27;re already invested in a major cloud, its own platform will save you integration work. Either way, compare the cost at your expected usage, not just the entry price.</p>

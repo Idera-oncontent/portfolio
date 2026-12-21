@@ -128,7 +128,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 .media{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:var(--pink)}
 .media svg,.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .badge{position:absolute;left:12px;top:12px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fff;color:var(--plum)}
-.b-video{background:#e62117;color:#fff}.b-live{background:var(--green);color:#2f4a1f}.b-spec{background:var(--pink)}.b-script,.b-pdf{background:var(--blue);color:#1f3352}
+.b-video{background:#e62117;color:#fff}.b-live{background:var(--green);color:#2f4a1f}.b-spec{background:var(--pink)}.b-script,.b-script,.b-draft{background:var(--blue);color:#1f3352}
 .stat{position:absolute;right:12px;bottom:12px;background:var(--plum);color:#fff;font-weight:800;font-size:15px;padding:5px 12px;border-radius:999px}
 .body{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;flex:1}
 .meta{font-size:13px;font-weight:600;color:var(--soft)}
@@ -231,21 +231,18 @@ function open(i,card){
  document.getElementById('vo').textContent=it.outlet;
  document.getElementById('vt').textContent=it.title;
  let b='',f='';
- if(it.kind==='video'){
-  b=`<div class="stage"><iframe src="https://www.youtube-nocookie.com/embed/${esc(it.yt)}?autoplay=1&rel=0" title="${esc(it.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`;
-  f=`<a class="btn d" href="https://www.youtube.com/watch?v=${esc(it.yt)}" target="_blank" rel="noopener">Watch on YouTube</a>`+(it.pdf?`<a class="btn o" href="samples/${esc(it.pdf)}" target="_blank" rel="noopener">Read my script</a>`:'');
- }else if(it.kind==='pdf'){
-  b=`<div class="stage doc"><iframe src="samples/${esc(it.pdf)}#view=FitH" title="${esc(it.title)}"></iframe></div>`;
-  f=`<a class="btn d" href="samples/${esc(it.pdf)}" target="_blank" rel="noopener">Open full screen</a>`;
- }else if(it.art){
-  b=`<article class="read"><p class="note">This is my draft as delivered to ${esc(it.outlet.split(',')[0])}. The published version on ${esc(host(it.url))} may include the client's own edits.</p><div id="artbody">Loading…</div></article>`;
-  f=`<a class="btn d" href="${esc(it.url)}" target="_blank" rel="noopener">Read it live on ${esc(host(it.url))}</a>`;
-  fetch('articles/'+it.art+'.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(h=>{const a=document.getElementById('artbody');if(a)a.innerHTML=h}).catch(()=>{const a=document.getElementById('artbody');if(a)a.innerHTML=`<p>This article couldn't load here. You can read it on ${esc(host(it.url))} with the button below.</p>`});
- }else{
-  const media=card.querySelector('.media').innerHTML;
-  b=`<div class="prev"><span class="media">${media}</span><div class="pbody"><p>${esc(it.desc)}</p><p>This piece is published on ${esc(host(it.url))} and opens there in a new tab.</p></div></div>`;
-  f=`<a class="btn d" href="${esc(it.url)}" target="_blank" rel="noopener">Read it on ${esc(host(it.url))}</a>`;
+ if(it.yt){
+  b+=`<div class="stage"><iframe src="https://www.youtube-nocookie.com/embed/${esc(it.yt)}?autoplay=1&rel=0" title="${esc(it.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`;
+  f+=`<a class="btn d" href="https://www.youtube.com/watch?v=${esc(it.yt)}" target="_blank" rel="noopener">Watch on YouTube</a>`;
  }
+ if(it.art){
+  const who=esc(it.outlet.split(',')[0]);
+  const note=it.spec?`A spec piece, written to show how I'd approach this brief.`:it.url?`This is my draft as delivered to ${who}. The published version on ${esc(host(it.url))} may include the client's own edits.`:it.yt?`The script as I wrote it for ${who}.`:`My draft as delivered to ${who}.`;
+  b+=`<article class="read"><p class="note">${note}</p><div id="artbody">Loading…</div></article>`;
+  fetch('articles/'+it.art+'.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(h=>{const a=document.getElementById('artbody');if(a)a.innerHTML=h}).catch(()=>{const a=document.getElementById('artbody');if(a)a.innerHTML='<p>This piece couldn\'t load. Please refresh and try again.</p>'});
+ }
+ if(it.url){f+=`<a class="btn ${it.yt?'o':'d'}" href="${esc(it.url)}" target="_blank" rel="noopener">Read it live on ${esc(host(it.url))}</a>`;}
+ if(!b){const media=card.querySelector('.media').innerHTML;b=`<div class="prev"><span class="media">${media}</span><div class="pbody"><p>${esc(it.desc)}</p></div></div>`;}
  vb.innerHTML=b;vf.innerHTML=f;
  dlg.querySelectorAll('.prev .badge,.prev .stat').forEach(e=>e.remove());
  dlg.showModal();vb.scrollTop=0;

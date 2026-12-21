@@ -49,9 +49,8 @@ def cover(item, color):
 
 def card(i, item, color):
     kind = item['kind']
-    label = {'video': 'Video', 'live': 'Live', 'pdf': 'Script' if 'script' in item.get('pdf', '') else 'PDF'}[kind]
-    if item.get('spec'):
-        label = 'Spec'
+    script = item['sec'] in ('youtube', 'history') or 'script' in item['title'].lower()
+    label = 'Spec' if item.get('spec') else 'Video' if item.get('yt') else 'Live' if item.get('url') else 'Script' if script else 'Draft'
     if item.get('yt'):
         media = cover(item | {'motif': 'play'}, color) + f'<img src="{YT(item["yt"])}" alt="" loading="lazy" onerror="this.remove()">'
     elif item.get('img'):
@@ -59,7 +58,7 @@ def card(i, item, color):
     else:
         media = cover(item, color)
     stat = f'<span class="stat">{E(item["stat"])}</span>' if item.get('stat') else ''
-    cta = {'video': 'Watch', 'live': 'Read' if item.get('art') else 'Preview', 'pdf': 'Read'}[kind]
+    cta = 'Watch + read script' if item.get('yt') and item.get('art') else 'Watch' if item.get('yt') else 'Read'
     return (f'<button class="card" type="button" data-i="{i}">'
             f'<span class="media">{media}<span class="badge b-{label.lower()}">{label}</span>{stat}</span>'
             f'<span class="body"><span class="meta">{E(item["outlet"])}</span>'
@@ -92,7 +91,7 @@ photo += (' </div>\n <div class="morechips" aria-hidden="true">'
           + ''.join(f'<div class="chip {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>' for c in under) + '</div>')
 
 logos = ''.join(f'<li><img src="{E(b["logo"])}" alt="{E(b["name"])}" style="height:{int(b.get("height", 40))}px" loading="lazy"></li>' for b in brands['brands'])
-data = [{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'pdf', 'yt', 'art')} for it in ITEMS]
+data = [{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec')} for it in ITEMS]
 nav = ''.join(f'<a href="#{s["id"]}">{E("Blog and SEO" if s["id"] == "blog" else s["name"].split(" and ")[0])}</a>' for s in SECTIONS)
 li = site['linkedin']
 

@@ -1,0 +1,133 @@
+<p><em>This is a spec piece written for a fictional brand to show how I approach SaaS email. Ledgerly is not a real company.</em></p>
+<p><strong>Brand:</strong> Ledgerly, a bookkeeping and invoicing app for freelancers <strong>Goal:</strong> Turn 14-day free trial users into paying customers <strong>Sequence:</strong> 5 emails, triggered by trial signup, with branches based on what the user has done in the app</p>
+<hr/>
+<h2>The thinking</h2>
+<p>Most trial users never reach the moment where the product clicks for them. For Ledgerly, that moment is sending a first invoice and seeing it get paid. So this sequence has one goal: get the user to send that first invoice. Every email either pushes toward it or builds on it.</p>
+<p>Generic “Day 3: Did you know about feature X?” emails ignore what the user has actually done. This sequence checks one thing before each send: <strong>has the user sent an invoice yet?</strong> Then it adapts.</p>
+<h2>Flow map</h2>
+<table>
+<colgroup>
+<col/>
+<col/>
+<col/>
+<col/>
+</colgroup>
+<thead>
+<tr>
+<th>#</th>
+<th>Sends</th>
+<th>If no invoice sent yet</th>
+<th>If an invoice has been sent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Right away</td>
+<td>Welcome: one task, send your first invoice</td>
+<td>(same)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Day 2</td>
+<td>“It takes 90 seconds” nudge</td>
+<td>Skip to email 3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Day 5</td>
+<td>Feature that saves time: recurring invoices</td>
+<td>(same)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Day 10</td>
+<td>Proof from a real-feeling user story</td>
+<td>Their own numbers so far</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Day 13</td>
+<td>Trial ends tomorrow</td>
+<td>Trial ends tomorrow, with their numbers</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h3>Email 1: Welcome</h3>
+<p><strong>Subject:</strong> Your first invoice is the only thing on today’s list <strong>Preheader:</strong> Everything else can wait.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>Welcome to Ledgerly.</p>
+<p>You probably signed up because chasing payments and tracking income in a spreadsheet is eating time you’d rather spend on actual work. Good news: you can fix the biggest part of that today.</p>
+<p>Send your first invoice. Pick a client, add what you did and what it costs, and hit send. Ledgerly handles the reminders, tracks when it’s opened, and tells you the moment it’s paid.</p>
+<p><strong>[Create my first invoice]</strong></p>
+<p>That’s it for today. Tomorrow you can explore the rest.</p>
+<p>The Ledgerly team</p>
+</blockquote>
+<h3>Email 2: The nudge (only if no invoice yet)</h3>
+<p><strong>Subject:</strong> 90 seconds, start to finish <strong>Preheader:</strong> We timed it.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>You haven’t sent your first invoice yet, and that’s fine. Most people put it off because they expect it to take a while.</p>
+<p>It doesn’t. We timed it: about 90 seconds for a new user with one client.</p>
+<ol type="1">
+<li>Add your client’s name and email</li>
+<li>Add a line for the work and the price</li>
+<li>Hit send</li>
+</ol>
+<p>If you have an invoice you already sent somewhere else this month, recreate it in Ledgerly. You’ll see exactly how the tracking works with no risk.</p>
+<p><strong>[Send my first invoice]</strong></p>
+</blockquote>
+<h3>Email 3: Recurring invoices</h3>
+<p><strong>Subject:</strong> Stop sending the same invoice every month <strong>Preheader:</strong> Set it once. Ledgerly sends it for you.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>If you have a retainer client, you send them the same invoice every month. Same amount, same line items, same “just a gentle reminder” email when it’s late.</p>
+<p>Recurring invoices do all of it for you. Set the amount and the date once, and Ledgerly sends the invoice and the reminders every month until you tell it to stop.</p>
+<p>Freelancers who set up even one recurring invoice tell us it’s the feature they’d miss most.</p>
+<p><strong>[Set up a recurring invoice]</strong></p>
+</blockquote>
+<h3>Email 4A: Proof (no invoice yet)</h3>
+<p><strong>Subject:</strong> How Ada stopped losing ₦300,000 a year to late payments <strong>Preheader:</strong> She didn’t change clients. She changed one habit.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>Ada is a freelance designer in Lagos. Two years ago she was owed money by at least three clients at any given time, and she never followed up because it felt awkward.</p>
+<p>Ledgerly’s automatic reminders took the awkward part away. Clients get a polite nudge three days before the due date and on the day itself, and she doesn’t have to write a word.</p>
+<p>Her average time to get paid dropped from 34 days to 11.</p>
+<p>Your trial has 4 days left. That’s enough time to send an invoice and watch it work.</p>
+<p><strong>[Send an invoice now]</strong></p>
+</blockquote>
+<p><em>(Spec note: in a real campaign this story would come from an actual customer, with permission.)</em></p>
+<h3>Email 4B: Their numbers (invoice sent)</h3>
+<p><strong>Subject:</strong> Your first 10 days on Ledgerly <strong>Preheader:</strong> Here’s what’s happened so far.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>Here’s your trial so far:</p>
+<ul>
+<li><strong>Invoices sent:</strong> [number]</li>
+<li><strong>Total invoiced:</strong> [amount]</li>
+<li><strong>Paid so far:</strong> [amount]</li>
+<li><strong>Reminders sent for you:</strong> [number]</li>
+</ul>
+<p>Every reminder on that list is an email you didn’t have to write.</p>
+<p><strong>[See your dashboard]</strong></p>
+</blockquote>
+<h3>Email 5: Trial ends tomorrow</h3>
+<p><strong>Subject:</strong> Your trial ends tomorrow <strong>Preheader:</strong> Here’s what stays and what stops.</p>
+<blockquote>
+<p>Hi [First name],</p>
+<p>Your free trial ends tomorrow. Here’s exactly what happens next, so there are no surprises.</p>
+<p><strong>If you upgrade:</strong> everything keeps running. Your invoices, reminders, and recurring invoices carry on as normal.</p>
+<p><strong>If you don’t:</strong> your data stays safe and you can still view it, but reminders and recurring invoices will pause.</p>
+<p>Ledgerly Pro is $9 a month. If it gets even one late invoice paid faster, it has paid for itself.</p>
+<p><strong>[Keep Ledgerly running]</strong></p>
+<p>Questions before you decide? Reply to this email. A real person reads every one.</p>
+</blockquote>
+<hr/>
+<h2>What this shows</h2>
+<ul>
+<li><strong>Behaviour-based branching</strong> instead of one fixed sequence for everyone</li>
+<li><strong>One goal per email</strong>, all pointing at the moment the product proves its value</li>
+<li><strong>Honest urgency:</strong> the trial-end email says plainly what happens either way, which builds the trust that gets people to pay</li>
+</ul>

@@ -50,9 +50,9 @@
       "outlet": "100M channel",
       "title": "10 Places On Earth You Are Not Allowed To Visit",
       "desc": "A travel and mystery countdown, from Surtsey to North Sentinel Island.",
-      "pdf": "10-places-not-allowed-to-visit-script.pdf",
       "yt": "N2_9m0VCnvk",
-      "stat": "945K views"
+      "stat": "945K views",
+      "art": "places"
     },
     {
       "sec": "youtube",
@@ -60,9 +60,9 @@
       "outlet": "One Quarter channel",
       "title": "What Happened To Pablo Escobar's $500 Billion Dollars",
       "desc": "A true crime and wealth deep dive into where the cartel fortune went.",
-      "pdf": "pablo-escobar-500-billion-script.pdf",
       "yt": "a4P-sCkOU-0",
-      "stat": "785K views"
+      "stat": "785K views",
+      "art": "escobar"
     },
     {
       "sec": "youtube",
@@ -70,9 +70,9 @@
       "outlet": "Famous Entertainment channel",
       "title": "Barron Trump: House Tour, $250 Million Palm Beach Mansion and More",
       "desc": "A celebrity lifestyle script on Mar-a-Lago and the homes behind the name.",
-      "pdf": "barron-trump-house-tour-script.pdf",
       "yt": "zqEy-XjfV1Q",
-      "stat": "658K views"
+      "stat": "658K views",
+      "art": "barron"
     },
     {
       "sec": "blog",
@@ -98,12 +98,12 @@
     },
     {
       "sec": "blog",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Spareroom",
       "title": "Section 8 Housing Landlord Requirements",
       "desc": "What US landlords need to know before accepting vouchers: inspections, rent rules and contracts.",
-      "pdf": "spareroom-section-8-landlord-requirements.pdf",
-      "img": "section8.jpg"
+      "img": "section8.jpg",
+      "art": "section8"
     },
     {
       "sec": "blog",
@@ -117,13 +117,13 @@
     },
     {
       "sec": "blog",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Code Capsules",
       "title": "The Best Heroku Alternatives for Managed App Hosting",
       "desc": "A comparison guide with a table and FAQ for a cloud hosting platform. Portfolio version of a 2023 article.",
-      "pdf": "heroku-alternatives-blog.pdf",
       "motif": "code",
-      "img": "code-capsules.jpg"
+      "img": "code-capsules.jpg",
+      "art": "heroku"
     },
     {
       "sec": "blog",
@@ -138,21 +138,21 @@
     },
     {
       "sec": "blog",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Ridge Products Welding",
       "title": "The Return of Metal Craftsmanship in Modern Home Design",
       "desc": "A guest post on why custom metalwork is back in luxury homes.",
-      "pdf": "ridge-metal-craftsmanship-modern-homes.pdf",
-      "img": "ridge.jpg"
+      "img": "ridge.jpg",
+      "art": "ridge"
     },
     {
       "sec": "blog",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "California Dog Kitchen",
       "title": "Why Your Family Dog Won't Stop Scratching",
       "desc": "Causes of itchy skin in dogs and what to feed to help.",
-      "pdf": "dog-wont-stop-scratching.pdf",
-      "img": "scratching.jpg"
+      "img": "scratching.jpg",
+      "art": "scratching"
     },
     {
       "sec": "blog",
@@ -178,13 +178,13 @@
     },
     {
       "sec": "blog",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Chastita",
       "title": "Chastity Cage Materials Compared: Metal vs Silicone vs Plastic",
       "desc": "An adult wellness ecommerce guide that helps buyers choose safely by material.",
-      "pdf": "chastity-cage-materials-compared.pdf",
       "motif": "doc",
-      "img": "chastita.jpg"
+      "img": "chastita.jpg",
+      "art": "chastita"
     },
     {
       "sec": "copy",
@@ -199,12 +199,12 @@
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Cypress Hemp",
       "title": "CBG Products collection page",
       "desc": "Collection page copy that explains a lesser-known cannabinoid and guides buyers to the right product.",
-      "pdf": "cypress-hemp-cbg-collection-page.pdf",
-      "img": "cypress.jpg"
+      "img": "cypress.jpg",
+      "art": "cypress"
     },
     {
       "sec": "copy",
@@ -219,54 +219,55 @@
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Wellness advertorial",
       "title": "What If Your Period Routine Could Be Simpler?",
       "desc": "An editorial-style advertorial that educates first, then sells.",
-      "pdf": "period-routine-advertorial.pdf",
       "motif": "doc",
       "spec": true,
-      "img": "advertorial.jpg"
+      "img": "advertorial.jpg",
+      "art": "advertorial"
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Video sales letter",
       "title": "Scale Your Ecom Brand: VSL script",
       "desc": "A hook-led sales video script for six-figure online store owners.",
-      "pdf": "ecom-vsl-script.pdf",
       "motif": "play",
-      "img": "vsl.jpg"
+      "img": "vsl.jpg",
+      "art": "vsl"
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "live",
       "outlet": "Leadfeeder",
       "title": "Leadfeeder product overview",
       "desc": "B2B SaaS product copy for website visitor tracking. Portfolio version of a 2021 page.",
-      "pdf": "leadfeeder-product-overview.pdf",
       "motif": "code",
-      "img": "leadfeeder.jpg"
+      "img": "leadfeeder.jpg",
+      "art": "leadfeeder",
+      "url": "https://www.leadfeeder.com/leadfeeder-for-sales/"
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Home office furniture",
       "title": "Halden Rise: standing desk product page",
       "desc": "Built around the questions careful buyers actually ask.",
-      "pdf": "halden-product-page-spec.pdf",
       "motif": "desk",
-      "spec": true
+      "spec": true,
+      "art": "halden"
     },
     {
       "sec": "copy",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Online course",
       "title": "Remote Writer Cohort: sales landing page",
       "desc": "Turns doubt into enrolment with honest, specific promises.",
-      "pdf": "remote-writer-cohort-landing-page-spec.pdf",
       "motif": "doc",
-      "spec": true
+      "spec": true,
+      "art": "remotewriter"
     },
     {
       "sec": "travel",
@@ -303,12 +304,13 @@
     },
     {
       "sec": "travel",
-      "kind": "pdf",
+      "kind": "live",
       "outlet": "Student travel",
       "title": "7 Best Things To Do in Lund, Sweden on a Student Budget",
       "desc": "An affordable guide to one of Sweden's oldest university towns.",
-      "pdf": "lund-sweden-student-budget-guide.pdf",
-      "img": "lund.jpg"
+      "img": "lund.jpg",
+      "art": "lund",
+      "url": "https://www.dailyscandinavian.com/7-best-things-to-do-in-lund-sweden-on-student-budget"
     },
     {
       "sec": "health",
@@ -345,74 +347,75 @@
     },
     {
       "sec": "health",
-      "kind": "pdf",
+      "kind": "live",
       "outlet": "BrightStar Care, brand video",
       "title": "How to Get Home Care After Surgery",
       "desc": "A short brand video script with scene directions.",
-      "pdf": "brightstar-home-care-after-surgery-script.pdf",
       "motif": "play",
-      "img": "surgery.jpg"
+      "img": "surgery.jpg",
+      "art": "surgery",
+      "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-to-arrange-in-home-nursing-in-cleveland,-ohio/"
     },
     {
       "sec": "history",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Ancient history",
       "title": "24 Hours in the Life of a Roman Slave",
       "desc": "A day in Roman servitude, from household labour to the road to freedom.",
-      "pdf": "24-hours-roman-slave-script.pdf",
       "motif": "column",
-      "img": "roman.jpg"
+      "img": "roman.jpg",
+      "art": "roman"
     },
     {
       "sec": "history",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "World War II",
       "title": "The Most Dangerous Man in Europe",
       "desc": "Otto Skorzeny, the commando whose legend outgrew the war.",
-      "pdf": "most-dangerous-man-in-europe-script.pdf",
       "motif": "doc",
-      "img": "skorzeny.jpg"
+      "img": "skorzeny.jpg",
+      "art": "skorzeny"
     },
     {
       "sec": "history",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Business history",
       "title": "The Poor Refugee Who Invented Patek Philippe",
       "desc": "How Antoni Patek built a watch house that nearly fell apart more than once.",
-      "pdf": "patek-philippe-refugee-script.pdf",
       "motif": "watch",
-      "img": "patek.jpg"
+      "img": "patek.jpg",
+      "art": "patek"
     },
     {
       "sec": "history",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Personal finance",
       "title": "How Compounding Works (And Why Most People Only Get Half of It)",
       "desc": "A finance explainer written for an investment channel.",
-      "pdf": "how-compounding-works-script.pdf",
       "motif": "chart",
-      "img": "compounding.jpg"
+      "img": "compounding.jpg",
+      "art": "compounding"
     },
     {
       "sec": "email",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "Ivy Cup, Omnisend",
       "title": "Welcome and abandoned cart flows",
       "desc": "3.8% of automated sends led to an order, against a 0.56% median for similar stores (Dec 2026).",
-      "pdf": "ivy-cup-email-flows-case-study.pdf",
       "motif": "mail",
-      "stat": "3.8% order rate"
+      "stat": "3.8% order rate",
+      "art": "ivyflows"
     },
     {
       "sec": "email",
-      "kind": "pdf",
+      "kind": "doc",
       "outlet": "SaaS onboarding",
       "title": "Ledgerly: free trial onboarding sequence",
       "desc": "Behaviour-based emails that adapt to what each trial user has done.",
-      "pdf": "ledgerly-onboarding-emails-spec.pdf",
       "motif": "mail",
       "spec": true,
-      "img": "ledgerly.jpg"
+      "img": "ledgerly.jpg",
+      "art": "ledgerly"
     }
   ]
 }
