@@ -8,7 +8,7 @@
 <meta name="description" content="Idera Moses-Oke: content strategist, copywriter and YouTube scriptwriter. YouTube scripts with millions of views, SEO articles, travel guides, health writing, product copy and email marketing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Fraunces:opsz,wght@9..144,500;9..144,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1b1117);--alt:light-dark(#fdf4f8,#21141b);--ink:light-dark(#2a1a22,#f6eef2);--soft:light-dark(#6d5562,#c9b6c0);--plum:#523441;--pink:#fca1c8;--green:#c8fca1;--blue:#a1c8fc;--card:light-dark(#fff,#26171f);--line:light-dark(#eadde3,#3a2631)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -111,7 +111,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
   <div class="btns"><a class="btn p" href="#youtube">See the work</a><a class="btn o" href="#contact">Hire me</a></div>
  </div>
  <div class="portrait">
-  <div class="frame"><span class="mono">IM</span><img src="img/headshot.jpg" alt="Idera Moses-Oke" onerror="this.remove()"></div>
+  <div class="frame"><span class="mono">IM</span><img src="img/headshot.webp" fetchpriority="high" alt="Idera Moses-Oke" onerror="this.remove()"></div>
 {{PHOTO_STATS}}
 </div></section>
 
@@ -188,7 +188,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 </style>
 <section class="about" id="contact"><div class="wrap">
  <div>
-  <div class="me"><img src="img/about.jpg" alt="Idera Moses-Oke smiling, in glasses and a silk headscarf" loading="lazy" onerror="this.remove()"><div><h2>About Idera</h2><span>Remote, writing for the world</span></div></div>
+  <div class="me"><img src="img/about.webp" alt="Idera Moses-Oke smiling, in glasses and a silk headscarf" loading="lazy" onerror="this.remove()"><div><h2>About Idera</h2><span>Remote, writing for the world</span></div></div>
   <p>I'm a content strategist, copywriter and YouTube scriptwriter working remotely with clients in the US, UK, Canada, Australia and beyond. I handle keyword research, search intent and briefs, then write the piece myself, so the strategy and the writing never get separated.</p>
   <p>Outside client work, I founded Cardinal Inc, a content agency. Running it has given me a founder's read on what content actually needs to do.</p>
   <p>I take on articles, guides, scripts, product copy and email programmes, as one-off pieces or ongoing work.</p>
@@ -296,7 +296,8 @@ function strat(a,s){
 const dlg=document.getElementById('viewer'),vb=document.getElementById('vb'),vf=document.getElementById('vf');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'site'}};
-function open(i,card){
+let efonts=0;function open(i,card){
+ if(/^flows-/.test(D[i].art||'')&&!efonts){efonts=1;const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Fraunces:opsz,wght@9..144,500;9..144,800&display=swap';document.head.appendChild(l)}
  const it=D[i];
  document.getElementById('vo').textContent=it.outlet;
  document.getElementById('vt').textContent=it.title;

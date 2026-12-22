@@ -54,7 +54,7 @@ def card(i, item, color):
     if item.get('yt'):
         media = cover(item | {'motif': 'play'}, color) + f'<img src="{YT(item["yt"])}" alt="" loading="lazy" onerror="this.remove()">'
     elif item.get('img'):
-        media = cover(item, color) + f'<img src="img/{item["img"]}" alt="" loading="lazy" onerror="this.remove()">'
+        media = cover(item, color) + f'<img src="{("thumbs/" + item["art"] + ".webp") if (ROOT / "public" / "thumbs" / (item["art"] + ".webp")).exists() else "img/" + item["img"]}" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
     else:
         media = cover(item, color)
     stat = f'<span class="stat">{E(item["stat"])}</span>' if item.get('stat') else ''
@@ -90,7 +90,8 @@ under = chips  # on phones every chip shows in a row under the hero instead of f
 photo += (' </div>\n <div class="morechips" aria-hidden="true">'
           + ''.join(f'<div class="chip {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>' for c in under) + '</div>')
 
-logos = ''.join(f'<li><img src="{E(b["logo"])}" alt="{E(b["name"])}" style="height:{int(b.get("height", 40))}px" loading="lazy"></li>' for b in brands['brands'])
+import os as _os
+logos = ''.join(f'<li><img src="{E(("img/logos-sm/" + _os.path.splitext(_os.path.basename(b["logo"]))[0] + ".webp") if (ROOT / "public" / "img" / "logos-sm" / (_os.path.splitext(_os.path.basename(b["logo"]))[0] + ".webp")).exists() else b["logo"])}" alt="{E(b["name"])}" style="height:{int(b.get("height", 40))}px" decoding="async"></li>' for b in brands['brands'])
 data = [{**{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec', 'ghost')}, 'st': (ROOT / 'content' / 'strategy' / f"{it.get('art')}.json").exists()} for it in ITEMS]
 nav = ''.join(f'<a href="#{s["id"]}">{E(s.get("nav", s["name"]))}</a>' for s in SECTIONS)
 li = site['linkedin']
