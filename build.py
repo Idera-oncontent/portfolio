@@ -49,7 +49,7 @@ def cover(item, color):
 
 def card(i, item, color):
     kind = item['kind']
-    script = item['sec'] in ('youtube', 'history') or 'script' in item['title'].lower()
+    script = item['sec'] in ('youtube', 'history') or item.get('art') == 'compounding' or 'script' in item['title'].lower()
     label = 'Spec' if item.get('spec') else 'Video' if item.get('yt') else 'Live' if item.get('url') else 'Script' if script else 'Draft'
     if item.get('yt'):
         media = cover(item | {'motif': 'play'}, color) + f'<img src="{YT(item["yt"])}" alt="" loading="lazy" onerror="this.remove()">'
