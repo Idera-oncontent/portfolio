@@ -83,6 +83,14 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 .c7{left:24%;bottom:-5%;--r:2deg;--d:4s}
 .c8{left:34%;top:-7%;--r:-2deg;--d:2.4s}
 .morechips{display:none}
+.rot{display:none}
+@media(max-width:820px){.morechips{display:none!important}
+ .rot{display:block;position:absolute;z-index:3;max-width:104px;transition:opacity .45s,transform .45s}
+ .portrait .rot .chip{position:static;display:block;animation:none;padding:5px 8px;font-size:9.5px;line-height:1.25;border-radius:9px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+ .rot .chip b{font-size:14px;display:block}
+ .rot.r1{top:52%;right:-12px;transform:rotate(3deg)}.rot.r2{bottom:-18px;left:-8px;transform:rotate(-3deg)}
+ .rot.fade{opacity:0;transform:translateY(6px) scale(.94)}}
+
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:340px}
  .portrait .chip{display:none}
  .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,40%);gap:16px 18px;align-items:center}
@@ -108,6 +116,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 </div></section>
 
 <style>
+@media(max-width:600px){.brands{padding:22px 0}.brands h2{margin-bottom:14px}.logos{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px!important}.logos li{padding:0!important;justify-content:center;background:none!important}.logos img{transform:none;height:auto!important;max-height:18px;max-width:100%}}
 .brands{padding:clamp(32px,4.5vw,56px) 0;border-bottom:1px solid var(--line);background:var(--card)}
 .brands h2{text-align:center;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:26px}
 .logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px 48px;list-style:none;padding:0;margin:0}
@@ -181,7 +190,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
  <div>
   <div class="me"><img src="img/about.jpg" alt="Idera Moses-Oke smiling, in glasses and a silk headscarf" loading="lazy" onerror="this.remove()"><div><h2>About Idera</h2><span>Remote, writing for the world</span></div></div>
   <p>I'm a content strategist, copywriter and YouTube scriptwriter working remotely with clients in the US, UK, Canada, Australia and beyond. I handle keyword research, search intent and briefs, then write the piece myself, so the strategy and the writing never get separated.</p>
-  <p>Outside client work, I founded Cardinal Inc, a content agency, and Ivy Cup, a menstrual health brand. Running both has given me a founder's read on what content actually needs to do.</p>
+  <p>Outside client work, I founded Cardinal Inc, a content agency. Running it has given me a founder's read on what content actually needs to do.</p>
   <p>I take on articles, guides, scripts, product copy and email programmes, as one-off pieces or ongoing work.</p>
  </div>
  <div class="contact">
@@ -318,6 +327,12 @@ document.getElementById('vx').addEventListener('click',close);
 dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
 dlg.addEventListener('close',()=>{vb.innerHTML='';if(location.hash.startsWith('#sample/'))history.replaceState(null,'',location.pathname)});
 document.querySelectorAll('.sh .hl').forEach(a=>a.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+a.getAttribute('href'));const s=document.createElement('span');s.className='hl-ok';s.textContent='Link copied';a.after(s);setTimeout(()=>s.remove(),1800)}catch(e){}}));
+(()=>{const mq=matchMedia('(max-width:820px)'),p=document.querySelector('.portrait'),src=[...document.querySelectorAll('.morechips .chip')];if(!p||!src.length)return;
+const slots=[0,1].map(k=>{const d=document.createElement('div');d.className='rot r'+(k+1);d.setAttribute('aria-hidden','true');p.appendChild(d);return d});
+const pick=[[],[]];src.forEach((c,i)=>pick[i%2].push(c));const at=[0,0];
+const show=k=>{slots[k].innerHTML='';slots[k].appendChild(pick[k][at[k]%pick[k].length].cloneNode(true))};show(0);show(1);
+const tick=k=>{if(!mq.matches)return;slots[k].classList.add('fade');setTimeout(()=>{at[k]++;show(k);slots[k].classList.remove('fade')},450)};
+setInterval(()=>tick(0),3200);setTimeout(()=>setInterval(()=>tick(1),3200),1600);})();
 const deep=()=>{const m=location.hash.match(/^#sample\/(.+)$/);if(!m)return;const i=D.findIndex((x,k)=>x.art===decodeURIComponent(m[1])||String(k)===m[1]);if(i<0)return;const c=document.querySelector('.card[data-i="'+i+'"]');c?.closest('.sec')?.scrollIntoView();open(i,c)};deep();window.addEventListener('hashchange',deep);
 const b=document.getElementById('copyEmail');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('{{EMAIL}}');b.textContent='Copied'}catch(e){b.textContent='{{EMAIL}}'}setTimeout(()=>{b.textContent='Copy email'},2500)});
