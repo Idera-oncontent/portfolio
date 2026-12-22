@@ -75,7 +75,7 @@ for s in SECTIONS:
     cards = ''.join(card(i, it, s['color']) for i, it in enumerate(ITEMS) if it['sec'] == s['id'])
     sections_html.append(
         f'<section class="sec" id="{s["id"]}"><div class="wrap">'
-        + (f'<div class="sh"><h2>{E(s["name"])}<span class="dot af" style="background:var(--{s["color"]})"></span><span class="tg2">{E(s["tag"])}</span></h2>' if s.get('tag') else f'<div class="sh"><h2><span class="dot" style="background:var(--{s["color"]})"></span>{E(s["name"])}</h2>')+f'<p>{E(s["intro"])}</p></div>'
+        + (f'<div class="sh"><h2>{E(s["name"])}<span class="tgw"><span class="dot af" style="background:var(--{s["color"]})"></span><span class="tg2">{E(s["tag"])}</span></span></h2>' if s.get('tag') else f'<div class="sh"><h2><span class="dot" style="background:var(--{s["color"]})"></span>{E(s["name"])}</h2>')+f'<p>{E(s["intro"])}</p></div>'
         f'<div class="grid">{cards}</div>{more(sum(1 for it in ITEMS if it["sec"] == s["id"]))}</div></section>')
 
 count = str(len(ITEMS))
