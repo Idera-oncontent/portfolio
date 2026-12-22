@@ -1,6 +1,18 @@
 {
  "sections": [
   {
+   "id": "travel",
+   "name": "Travel and destinations",
+   "color": "pink",
+   "intro": "Destination guides written to rank and to help readers plan."
+  },
+  {
+   "id": "history",
+   "name": "History and explainers",
+   "color": "blue",
+   "intro": "Narrative scripts that turn dense research into a story people stay for."
+  },
+  {
    "id": "youtube",
    "name": "YouTube scripts",
    "color": "pink",
@@ -19,22 +31,10 @@
    "intro": "Product and collection pages, sales scripts, landing pages and advertorials. Spec pieces are marked."
   },
   {
-   "id": "travel",
-   "name": "Travel and destinations",
-   "color": "pink",
-   "intro": "Destination guides written to rank and to help readers plan."
-  },
-  {
    "id": "health",
    "name": "Health and wellness",
    "color": "green",
    "intro": "Clear, accurate health content backed by a medical degree."
-  },
-  {
-   "id": "history",
-   "name": "History and explainers",
-   "color": "blue",
-   "intro": "Narrative scripts that turn dense research into a story people stay for."
   },
   {
    "id": "email",
