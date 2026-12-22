@@ -1,0 +1,36 @@
+{
+ "brief": "Parents want to share their hobby with their kids but fear it'll go wrong. I split the guide into before and during the trip, so it reads like a checklist a parent can follow, and kept the focus on safety, kid-sized gear and patience.",
+ "pills": [
+  "Parent anxiety",
+  "Before and during",
+  "Safety first",
+  "Kid-sized gear",
+  "Checklist format"
+ ],
+ "notes": [
+  {
+   "a": "Going out with kids",
+   "l": "Hook",
+   "h": "Validate the overwhelm",
+   "t": "Starting with how hard outings with kids can be shows parents I understand them, which makes the advice easier to trust."
+  },
+  {
+   "a": "Know Where You're Going",
+   "l": "Planning",
+   "h": "Plan before you pack",
+   "t": "Choosing the route and duration first prevents the most common family-trip mistake: going too far, too soon."
+  },
+  {
+   "a": "Paddle Sizes for Kids",
+   "l": "Detail",
+   "h": "Specifics parents can't guess",
+   "t": "Paddle sizing is the kind of detail parents don't know to ask about. Including it signals real expertise."
+  },
+  {
+   "a": "Go Slow, Be Patient",
+   "l": "Close",
+   "h": "Make it about the experience",
+   "t": "Ending on patience reframes success as the kids enjoying the day, which is what parents really want."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "brief": "A how-to for paddleboarders at different levels. I grouped turning techniques by difficulty, from the basic sweep to the step-back turn, so beginners and experienced paddlers can jump to their level, then covered the posture and balance that make every turn work.",
+ "pills": [
+  "Skill-level labels",
+  "Progressive techniques",
+  "Posture and balance",
+  "FAQ snippets",
+  "Dual audience"
+ ],
+ "notes": [
+  {
+   "a": "It goes without saying",
+   "l": "Hook",
+   "h": "Make the skill feel inevitable",
+   "t": "Framing turning as something every paddler needs makes the guide relevant to everyone who has a board."
+  },
+  {
+   "a": "The Basic Sweep Stroke",
+   "l": "Levels",
+   "h": "Label each technique by level",
+   "t": "Difficulty labels let readers find their place quickly and see a path to improve."
+  },
+  {
+   "a": "Getting Posture and Balance",
+   "l": "Foundation",
+   "h": "Fix the root cause",
+   "t": "Most failed turns come from posture. This section helps readers whichever technique they try."
+  },
+  {
+   "a": "How Do You Turn SUP On A Wave?",
+   "l": "SEO",
+   "h": "Capture long-tail questions",
+   "t": "FAQs target specific follow-up searches that bring in more experienced paddlers."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "brief": "People searching for canoeing spots in Boston are visitors or locals planning a free weekend, and they want to choose quickly. I opened with the city they already know, then gave seven numbered spots ranging from open harbour to calm ponds, so every skill level finds a match. Beginner tips and FAQs about permits answer the questions that stop people going.",
+ "pills": [
+  "Local intent",
+  "Numbered spots",
+  "Skill-level range",
+  "Beginner tips",
+  "FAQ snippets"
+ ],
+ "notes": [
+  {
+   "a": "Best known for its famous",
+   "l": "Hook",
+   "h": "Start with the Boston they know",
+   "t": "Baked beans, the Marathon, the Red Sox: opening with familiar landmarks makes the city feel known before I show it from the water."
+  },
+  {
+   "a": "1. Boston Harbor Islands",
+   "l": "Structure",
+   "h": "Lead with the showpiece",
+   "t": "The Harbor Islands are the most impressive option, so they go first to prove the list is worth reading. Calmer spots follow for beginners."
+  },
+  {
+   "a": "6. Jamaica Pond",
+   "l": "Range",
+   "h": "Include an easy win",
+   "t": "A sheltered pond gives nervous beginners and families a spot they can try this weekend, which widens the audience."
+  },
+  {
+   "a": "Tips for Canoeing Beginners",
+   "l": "Conversion",
+   "h": "Remove first-timer fear",
+   "t": "Practical tips turn \"maybe one day\" into a plan, and keep beginners on the client's site for related gear content."
+  },
+  {
+   "a": "Can You Canoe In Boston Harbor?",
+   "l": "SEO",
+   "h": "Answer the exact searches",
+   "t": "FAQs mirror the questions people type into Google, which helps the page appear in People Also Ask boxes."
+  }
+ ]
+}

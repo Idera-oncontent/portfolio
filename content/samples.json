@@ -2,48 +2,356 @@
  "sections": [
   {
    "id": "travel",
-   "name": "Travel and destinations",
+   "name": "Travel & Geography",
+   "nav": "Travel",
+   "tag": "SEO",
    "color": "pink",
    "intro": "Destination guides written to rank and to help readers plan."
   },
   {
    "id": "history",
-   "name": "History and explainers",
+   "name": "History & Culture",
+   "nav": "History",
    "color": "blue",
    "intro": "Narrative scripts that turn dense research into a story people stay for."
   },
   {
+   "id": "lifestyle",
+   "name": "Lifestyle & Leisure",
+   "nav": "Lifestyle",
+   "tag": "SEO",
+   "color": "green",
+   "intro": "Outdoor, home and pet content for readers planning how they spend their time."
+  },
+  {
+   "id": "health",
+   "name": "Health & Science",
+   "nav": "Health",
+   "tag": "SEO",
+   "color": "blue",
+   "intro": "Clear, accurate health and fitness content, careful with every claim."
+  },
+  {
+   "id": "edu",
+   "name": "Educational Content",
+   "nav": "Educational",
+   "tag": "SEO",
+   "color": "pink",
+   "intro": "Step-by-step explainers and how-tos that make complicated things simple."
+  },
+  {
    "id": "youtube",
-   "name": "YouTube scripts",
+   "name": "YouTube Scripts",
+   "nav": "YouTube",
    "color": "pink",
    "intro": "Long-form, research-heavy scripts built for retention. View counts as of December 2026."
   },
   {
    "id": "blog",
-   "name": "Blog and SEO content",
+   "name": "Blog & SEO Content",
+   "nav": "Blog & SEO",
    "color": "green",
-   "intro": "Search-led articles and buyer's guides for brands in home, pets, property, tech and ecommerce."
+   "intro": "Search-led articles and buyer's guides for brands in home, tech, property and ecommerce."
   },
   {
    "id": "copy",
    "name": "Copywriting",
+   "nav": "Copywriting",
    "color": "blue",
    "intro": "Product and collection pages, sales scripts, landing pages and advertorials. Spec pieces are marked."
   },
   {
-   "id": "health",
-   "name": "Health and wellness",
-   "color": "green",
-   "intro": "Clear, accurate health content backed by a medical degree."
-  },
-  {
    "id": "email",
-   "name": "Email marketing",
+   "name": "Email Marketing",
+   "nav": "Email",
    "color": "pink",
    "intro": "Flow strategy, triggers, timing and every email, so each message has one job."
   }
  ],
  "samples": [
+  {
+   "sec": "travel",
+   "kind": "live",
+   "outlet": "Tripsm, Yunnan",
+   "title": "Lijiang Old Town: Everything You Need to Know",
+   "desc": "A UNESCO World Heritage town: when to visit, what to see and how to make the most of it.",
+   "url": "https://tripsm.com/yunnan/lijiang-old-town.html",
+   "art": "lijiang",
+   "motif": "mountain",
+   "img": "lijiang.jpg"
+  },
+  {
+   "sec": "travel",
+   "kind": "live",
+   "outlet": "Student travel",
+   "title": "7 Best Things To Do in Lund, Sweden on a Student Budget",
+   "desc": "An affordable guide to one of Sweden's oldest university towns.",
+   "img": "lund.jpg",
+   "art": "lund",
+   "url": "https://www.dailyscandinavian.com/7-best-things-to-do-in-lund-sweden-on-student-budget/"
+  },
+  {
+   "sec": "travel",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "Best Places to Go Canoeing in Boston",
+   "desc": "Seven paddling spots from the Harbor Islands to Jamaica Pond, with beginner tips and permit FAQs.",
+   "url": "https://activeonthewater.com/best-places-to-go-canoeing-in-boston/",
+   "img": "../articles/media/boston/01.jpg",
+   "ghost": true,
+   "art": "boston",
+   "motif": "wave"
+  },
+  {
+   "sec": "travel",
+   "kind": "live",
+   "outlet": "Tripsm, Yunnan",
+   "title": "Shangri-La travel guide",
+   "desc": "Monasteries, mountain scenery and Tibetan culture in the Diqing prefecture capital.",
+   "url": "https://tripsm.com/yunnan/shangri-la.html",
+   "art": "shangrila",
+   "motif": "mountain",
+   "img": "shangrila.jpg"
+  },
+  {
+   "sec": "travel",
+   "kind": "live",
+   "outlet": "Tripsm, Yunnan",
+   "title": "Dali Ancient City travel guide",
+   "desc": "Bai culture, Erhai Lake and the old town between Kunming and Lijiang.",
+   "url": "https://tripsm.com/yunnan/dali-ancient-city.html",
+   "art": "dali",
+   "motif": "mountain",
+   "img": "dali.jpg"
+  },
+  {
+   "sec": "history",
+   "kind": "doc",
+   "outlet": "Ancient history",
+   "title": "24 Hours in the Life of a Roman Slave",
+   "desc": "A day in Roman servitude, from household labour to the road to freedom.",
+   "motif": "column",
+   "img": "roman.jpg",
+   "art": "roman"
+  },
+  {
+   "sec": "history",
+   "kind": "doc",
+   "outlet": "World War II",
+   "title": "The Most Dangerous Man in Europe",
+   "desc": "Otto Skorzeny, the commando whose legend outgrew the war.",
+   "motif": "doc",
+   "img": "skorzeny.jpg",
+   "art": "skorzeny"
+  },
+  {
+   "sec": "history",
+   "kind": "doc",
+   "outlet": "Business history",
+   "title": "The Poor Refugee Who Invented Patek Philippe",
+   "desc": "How Antoni Patek built a watch house that nearly fell apart more than once.",
+   "motif": "watch",
+   "img": "patek.jpg",
+   "art": "patek"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "The Ultimate Guide to Kayaking",
+   "desc": "Gear, buying decisions, posture and strokes: the complete beginner's path onto the water.",
+   "url": "https://activeonthewater.com/ultimate-guide-to-kayaking/",
+   "img": "../articles/media/kayakguide/01.jpg",
+   "ghost": true,
+   "art": "kayakguide",
+   "motif": "wave"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "Empava",
+   "title": "5 Kitchen Layouts and the Best Appliances for Each",
+   "desc": "Design-led content that matches layout types to the right appliances.",
+   "url": "https://empava.com/blogs/new/5-kitchen-layouts-and-the-best-appliances-for-each",
+   "art": "kitchen",
+   "motif": "kitchen",
+   "img": "../articles/media/kitchen/01.jpg"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "California Dog Kitchen, on Just Simply Mom",
+   "title": "Best Fresh Dog Foods for Busy Moms",
+   "desc": "A guest post comparing fresh dog food brands for families short on time.",
+   "url": "https://justsimplymom.com/best-fresh-dog-foods/",
+   "img": "busymoms.jpg",
+   "art": "dogfood"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "Empava",
+   "title": "Choosing and Installing a Garden Tub in Your Outdoor Space",
+   "desc": "A planning and installation guide for outdoor tubs, from sizing to placement.",
+   "url": "https://empava.com/blogs/new/the-ultimate-guide-to-choosing-and-installing-an-empava-garden-tub-in-your-outdoor-space",
+   "art": "gardentub",
+   "motif": "tub",
+   "img": "../articles/media/gardentub/01.jpg"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "Kayaking With Kids: Here's How!",
+   "desc": "A parent's guide to planning, packing and paddling safely with children.",
+   "url": "https://activeonthewater.com/kayaking-with-kids-heres-how/",
+   "img": "../articles/media/kayakkids/01.jpg",
+   "ghost": true,
+   "art": "kayakkids",
+   "motif": "wave"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "live",
+   "outlet": "Empava",
+   "title": "5 Wellness Benefits of Cold and Hot Plunge Therapy",
+   "desc": "From muscle recovery to mindfulness, written for a brand launching plunge tubs.",
+   "url": "https://empava.com/blogs/new/5-wellness-benefits-of-cold-hot-plunge-therapy-from-muscle-recovery-to-mindfulness",
+   "art": "plunge",
+   "motif": "plunge",
+   "img": "../articles/media/plunge/01.jpg"
+  },
+  {
+   "sec": "lifestyle",
+   "kind": "doc",
+   "outlet": "California Dog Kitchen",
+   "title": "Why Your Family Dog Won't Stop Scratching",
+   "desc": "Causes of itchy skin in dogs and what to feed to help.",
+   "img": "scratching.jpg",
+   "art": "scratching"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "SaltLab",
+   "title": "The Ultimate Guide to Magnesium Supplements",
+   "desc": "What magnesium does, signs of deficiency and how to choose a supplement, for an Australian wellness brand.",
+   "url": "https://saltlaboratory.com/blogs/blog/the-ultimate-guide-to-magnesium-supplements",
+   "art": "magnesium",
+   "motif": "drop",
+   "img": "saltlab.jpg"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "Health Benefits of Paddleboarding",
+   "desc": "Nine evidence-minded benefits, from core strength to mental health, plus tips for starting out.",
+   "url": "https://activeonthewater.com/health-benefits-of-paddleboarding/",
+   "ghost": true,
+   "art": "paddlehealth",
+   "motif": "wave",
+   "img": "../articles/media/paddleturn/02.jpg"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "BrightStar Care",
+   "title": "How Much Is Overnight Care for the Elderly",
+   "desc": "Awake versus standby care, local costs and how families can pay.",
+   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-much-is-overnight-care-for-elderly/",
+   "art": "overnight",
+   "motif": "moon",
+   "img": "../articles/media/overnight/01.jpg"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "What Muscles Are Used When Kayaking?",
+   "desc": "A muscle-by-muscle breakdown of the full-body workout behind every stroke.",
+   "url": "https://activeonthewater.com/what-muscles-are-used-when-kayaking/",
+   "img": "../articles/media/kayakmuscles/01.jpg",
+   "ghost": true,
+   "art": "kayakmuscles",
+   "motif": "wave"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "BrightStar Care",
+   "title": "BrightStar Care vs Right at Home Cleveland",
+   "desc": "A fair competitor comparison that helps families choose by level of care.",
+   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/brightstar-care-vs-right-at-home-cleveland-choosing-the-right-in-home-care/",
+   "art": "vsrah",
+   "motif": "care",
+   "img": "../articles/media/vsrah/01.jpg"
+  },
+  {
+   "sec": "health",
+   "kind": "live",
+   "outlet": "BrightStar Care, brand video",
+   "title": "How to Get Home Care After Surgery",
+   "desc": "A short brand video script with scene directions.",
+   "motif": "play",
+   "img": "surgery.jpg",
+   "art": "surgery",
+   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-to-arrange-in-home-nursing-in-cleveland,-ohio/"
+  },
+  {
+   "sec": "edu",
+   "kind": "live",
+   "outlet": "Tuttle Twins",
+   "title": "A Complete Guide to Homeschooling in Colorado",
+   "desc": "Colorado's three legal pathways, assessments and graduation rules. One of 13 state guides I've written for Tuttle Twins.",
+   "url": "https://www.tuttletwins.com/blogs/blog/homeschooling-in-colorado",
+   "art": "colorado",
+   "motif": "doc",
+   "img": "../articles/media/colorado/01.jpg"
+  },
+  {
+   "sec": "edu",
+   "kind": "doc",
+   "outlet": "Personal finance",
+   "title": "How Compounding Works (And Why Most People Only Get Half of It)",
+   "desc": "A finance explainer written for an investment channel.",
+   "motif": "chart",
+   "img": "compounding.jpg",
+   "art": "compounding"
+  },
+  {
+   "sec": "edu",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "How to Get Started Kayaking",
+   "desc": "From choosing gear to getting in and out of the boat, a beginner's first-day guide.",
+   "url": "https://activeonthewater.com/kayaking-how-to-get-started-for-beginners/",
+   "img": "../articles/media/kayakstart/01.jpg",
+   "ghost": true,
+   "art": "kayakstart",
+   "motif": "wave"
+  },
+  {
+   "sec": "edu",
+   "kind": "doc",
+   "outlet": "Spareroom",
+   "title": "Section 8 Housing Landlord Requirements",
+   "desc": "What US landlords need to know before accepting vouchers: inspections, rent rules and contracts.",
+   "img": "section8.jpg",
+   "art": "section8"
+  },
+  {
+   "sec": "edu",
+   "kind": "live",
+   "outlet": "Ghostwritten for Active on the Water",
+   "title": "How to Turn on a Paddleboard",
+   "desc": "Four turning techniques, from the beginner sweep to the advanced step-back turn.",
+   "url": "https://activeonthewater.com/paddle-boarding-how-to-turn-for-beginners-and-experts/",
+   "img": "../articles/media/paddleturn/01.jpg",
+   "ghost": true,
+   "art": "paddleturn",
+   "motif": "wave"
+  },
   {
    "sec": "youtube",
    "kind": "video",
@@ -77,17 +385,6 @@
   {
    "sec": "blog",
    "kind": "live",
-   "outlet": "Tuttle Twins",
-   "title": "A Complete Guide to Homeschooling in Colorado",
-   "desc": "Colorado's three legal pathways, assessments and graduation rules. One of 13 state guides I've written for Tuttle Twins.",
-   "url": "https://www.tuttletwins.com/blogs/blog/homeschooling-in-colorado",
-   "art": "colorado",
-   "motif": "doc",
-   "img": "../articles/media/colorado/01.jpg"
-  },
-  {
-   "sec": "blog",
-   "kind": "live",
    "outlet": "Empava",
    "title": "Best Under Cabinet Range Hoods: A Guide to the Best Models",
    "desc": "A buyer's guide for a kitchen appliance brand, built around how people actually cook.",
@@ -95,25 +392,6 @@
    "art": "rangehood",
    "motif": "hood",
    "img": "../articles/media/rangehood/01.jpg"
-  },
-  {
-   "sec": "blog",
-   "kind": "doc",
-   "outlet": "Spareroom",
-   "title": "Section 8 Housing Landlord Requirements",
-   "desc": "What US landlords need to know before accepting vouchers: inspections, rent rules and contracts.",
-   "img": "section8.jpg",
-   "art": "section8"
-  },
-  {
-   "sec": "blog",
-   "kind": "live",
-   "outlet": "California Dog Kitchen, on Just Simply Mom",
-   "title": "Best Fresh Dog Foods for Busy Moms",
-   "desc": "A guest post comparing fresh dog food brands for families short on time.",
-   "url": "https://justsimplymom.com/best-fresh-dog-foods/",
-   "img": "busymoms.jpg",
-   "art": "dogfood"
   },
   {
    "sec": "blog",
@@ -127,54 +405,12 @@
   },
   {
    "sec": "blog",
-   "kind": "live",
-   "outlet": "Empava",
-   "title": "Choosing and Installing a Garden Tub in Your Outdoor Space",
-   "desc": "A planning and installation guide for outdoor tubs, from sizing to placement.",
-   "url": "https://empava.com/blogs/new/the-ultimate-guide-to-choosing-and-installing-an-empava-garden-tub-in-your-outdoor-space",
-   "art": "gardentub",
-   "motif": "tub",
-   "img": "../articles/media/gardentub/01.jpg"
-  },
-  {
-   "sec": "blog",
    "kind": "doc",
    "outlet": "Ridge Products Welding",
    "title": "The Return of Metal Craftsmanship in Modern Home Design",
    "desc": "A guest post on why custom metalwork is back in luxury homes.",
    "img": "ridge.jpg",
    "art": "ridge"
-  },
-  {
-   "sec": "blog",
-   "kind": "doc",
-   "outlet": "California Dog Kitchen",
-   "title": "Why Your Family Dog Won't Stop Scratching",
-   "desc": "Causes of itchy skin in dogs and what to feed to help.",
-   "img": "scratching.jpg",
-   "art": "scratching"
-  },
-  {
-   "sec": "blog",
-   "kind": "live",
-   "outlet": "Empava",
-   "title": "5 Wellness Benefits of Cold and Hot Plunge Therapy",
-   "desc": "From muscle recovery to mindfulness, written for a brand launching plunge tubs.",
-   "url": "https://empava.com/blogs/new/5-wellness-benefits-of-cold-hot-plunge-therapy-from-muscle-recovery-to-mindfulness",
-   "art": "plunge",
-   "motif": "plunge",
-   "img": "../articles/media/plunge/01.jpg"
-  },
-  {
-   "sec": "blog",
-   "kind": "live",
-   "outlet": "Empava",
-   "title": "5 Kitchen Layouts and the Best Appliances for Each",
-   "desc": "Design-led content that matches layout types to the right appliances.",
-   "url": "https://empava.com/blogs/new/5-kitchen-layouts-and-the-best-appliances-for-each",
-   "art": "kitchen",
-   "motif": "kitchen",
-   "img": "../articles/media/kitchen/01.jpg"
   },
   {
    "sec": "blog",
@@ -208,17 +444,6 @@
   },
   {
    "sec": "copy",
-   "kind": "live",
-   "outlet": "Chiarella",
-   "title": "Italian Still Mineral Water product page",
-   "desc": "The companion page, written for shoppers comparing still waters.",
-   "url": "https://chiarella.com/products/italian-still-mineral-water",
-   "art": "still",
-   "motif": "bottle",
-   "img": "chiarella.jpg"
-  },
-  {
-   "sec": "copy",
    "kind": "doc",
    "outlet": "Wellness advertorial",
    "title": "What If Your Period Routine Could Be Simpler?",
@@ -227,6 +452,17 @@
    "spec": true,
    "img": "advertorial.jpg",
    "art": "advertorial"
+  },
+  {
+   "sec": "copy",
+   "kind": "live",
+   "outlet": "Chiarella",
+   "title": "Italian Still Mineral Water product page",
+   "desc": "The companion page, written for shoppers comparing still waters.",
+   "url": "https://chiarella.com/products/italian-still-mineral-water",
+   "art": "still",
+   "motif": "bottle",
+   "img": "chiarella.jpg"
   },
   {
    "sec": "copy",
@@ -270,133 +506,6 @@
    "spec": true,
    "art": "remotewriter",
    "img": "remotewriter.jpg"
-  },
-  {
-   "sec": "travel",
-   "kind": "live",
-   "outlet": "Tripsm, Yunnan",
-   "title": "Dali Ancient City travel guide",
-   "desc": "Bai culture, Erhai Lake and the old town between Kunming and Lijiang.",
-   "url": "https://tripsm.com/yunnan/dali-ancient-city.html",
-   "art": "dali",
-   "motif": "mountain",
-   "img": "dali.jpg"
-  },
-  {
-   "sec": "travel",
-   "kind": "live",
-   "outlet": "Tripsm, Yunnan",
-   "title": "Lijiang Old Town: Everything You Need to Know",
-   "desc": "A UNESCO World Heritage town: when to visit, what to see and how to make the most of it.",
-   "url": "https://tripsm.com/yunnan/lijiang-old-town.html",
-   "art": "lijiang",
-   "motif": "mountain",
-   "img": "lijiang.jpg"
-  },
-  {
-   "sec": "travel",
-   "kind": "live",
-   "outlet": "Tripsm, Yunnan",
-   "title": "Shangri-La travel guide",
-   "desc": "Monasteries, mountain scenery and Tibetan culture in the Diqing prefecture capital.",
-   "url": "https://tripsm.com/yunnan/shangri-la.html",
-   "art": "shangrila",
-   "motif": "mountain",
-   "img": "shangrila.jpg"
-  },
-  {
-   "sec": "travel",
-   "kind": "live",
-   "outlet": "Student travel",
-   "title": "7 Best Things To Do in Lund, Sweden on a Student Budget",
-   "desc": "An affordable guide to one of Sweden's oldest university towns.",
-   "img": "lund.jpg",
-   "art": "lund",
-   "url": "https://www.dailyscandinavian.com/7-best-things-to-do-in-lund-sweden-on-student-budget"
-  },
-  {
-   "sec": "health",
-   "kind": "live",
-   "outlet": "SaltLab",
-   "title": "The Ultimate Guide to Magnesium Supplements",
-   "desc": "What magnesium does, signs of deficiency and how to choose a supplement, for an Australian wellness brand.",
-   "url": "https://saltlaboratory.com/blogs/blog/the-ultimate-guide-to-magnesium-supplements",
-   "art": "magnesium",
-   "motif": "drop",
-   "img": "saltlab.jpg"
-  },
-  {
-   "sec": "health",
-   "kind": "live",
-   "outlet": "BrightStar Care",
-   "title": "How Much Is Overnight Care for the Elderly",
-   "desc": "Awake versus standby care, local costs and how families can pay.",
-   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-much-is-overnight-care-for-elderly/",
-   "art": "overnight",
-   "motif": "moon",
-   "img": "../articles/media/overnight/01.jpg"
-  },
-  {
-   "sec": "health",
-   "kind": "live",
-   "outlet": "BrightStar Care",
-   "title": "BrightStar Care vs Right at Home Cleveland",
-   "desc": "A fair competitor comparison that helps families choose by level of care.",
-   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/brightstar-care-vs-right-at-home-cleveland-choosing-the-right-in-home-care/",
-   "art": "vsrah",
-   "motif": "care",
-   "img": "../articles/media/vsrah/01.jpg"
-  },
-  {
-   "sec": "health",
-   "kind": "live",
-   "outlet": "BrightStar Care, brand video",
-   "title": "How to Get Home Care After Surgery",
-   "desc": "A short brand video script with scene directions.",
-   "motif": "play",
-   "img": "surgery.jpg",
-   "art": "surgery",
-   "url": "https://www.brightstarcare.com/locations/cuyahoga-west/about-us/blog/how-to-arrange-in-home-nursing-in-cleveland,-ohio/"
-  },
-  {
-   "sec": "history",
-   "kind": "doc",
-   "outlet": "Ancient history",
-   "title": "24 Hours in the Life of a Roman Slave",
-   "desc": "A day in Roman servitude, from household labour to the road to freedom.",
-   "motif": "column",
-   "img": "roman.jpg",
-   "art": "roman"
-  },
-  {
-   "sec": "history",
-   "kind": "doc",
-   "outlet": "World War II",
-   "title": "The Most Dangerous Man in Europe",
-   "desc": "Otto Skorzeny, the commando whose legend outgrew the war.",
-   "motif": "doc",
-   "img": "skorzeny.jpg",
-   "art": "skorzeny"
-  },
-  {
-   "sec": "history",
-   "kind": "doc",
-   "outlet": "Business history",
-   "title": "The Poor Refugee Who Invented Patek Philippe",
-   "desc": "How Antoni Patek built a watch house that nearly fell apart more than once.",
-   "motif": "watch",
-   "img": "patek.jpg",
-   "art": "patek"
-  },
-  {
-   "sec": "history",
-   "kind": "doc",
-   "outlet": "Personal finance",
-   "title": "How Compounding Works (And Why Most People Only Get Half of It)",
-   "desc": "A finance explainer written for an investment channel.",
-   "motif": "chart",
-   "img": "compounding.jpg",
-   "art": "compounding"
   },
   {
    "sec": "email",

@@ -1,0 +1,36 @@
+{
+ "brief": "Pillar content for a paddling site has to serve complete beginners and earn links from smaller articles. I structured the guide in the order a beginner actually needs things: what to wear and pack, how to choose a kayak, then how to sit, hold the paddle and launch. It reassures readers that the slow start is worth it.",
+ "pills": [
+  "Pillar page",
+  "Beginner journey order",
+  "Gear checklist",
+  "Buying guide",
+  "Internal linking hub"
+ ],
+ "notes": [
+  {
+   "a": "While learning how to kayak",
+   "l": "Hook",
+   "h": "Promise the payoff",
+   "t": "Admitting that learning can feel slow, then promising it's worth it, sets honest expectations and keeps beginners going."
+  },
+  {
+   "a": "Kayak Gear and Clothing",
+   "l": "Sequence",
+   "h": "Gear before technique",
+   "t": "Beginners worry about being unprepared before they worry about strokes, so the guide starts with what to bring."
+  },
+  {
+   "a": "What To Know Before Buying",
+   "l": "Decision",
+   "h": "A buying guide inside the guide",
+   "t": "Seating, material and cost are where readers spend money. Covering them makes the page useful for commercial searches too."
+  },
+  {
+   "a": "Launching, Posture, and Paddle-Hold",
+   "l": "Skill",
+   "h": "End on the first paddle",
+   "t": "The guide finishes with what readers will do on their first day, leaving them ready to get on the water."
+  }
+ ]
+}

@@ -122,7 +122,7 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 .sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px 40px;align-items:end;margin-bottom:28px}
 .sh h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.015em}
 .sh p{margin:0;color:var(--soft);max-width:38em}
-.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:12px;vertical-align:.12em}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:12px;vertical-align:.12em}.sh h2 .tg2{color:var(--soft);font-weight:700}.sh h2 .dot.af{margin:0 12px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
 .card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .15s,box-shadow .15s;color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(82,52,65,.18)}
@@ -292,14 +292,17 @@ function open(i,card){
  }
  if(it.art){
   const who=esc(it.outlet.split(',')[0]);
-  const note=it.spec?`A spec piece, written to show how I'd approach this brief.`:it.url?`This is my draft as delivered to ${who}. The published version on ${esc(host(it.url))} may include the client's own edits.`:it.yt?`The script as I wrote it for ${who}.`:`My draft as delivered to ${who}.`;
+  const note=it.ghost?`Ghostwritten: published on ${esc(host(it.url))} under the client's byline. This is my original manuscript, so the live version may include their edits.`:it.spec?`A spec piece, written to show how I'd approach this brief.`:it.url?`This is my draft as delivered to ${who}. The published version on ${esc(host(it.url))} may include the client's own edits.`:it.yt?`The script as I wrote it for ${who}.`:`My draft as delivered to ${who}.`;
   b+=`<article class="read"><p class="note">${note}</p><div id="artbody">Loading…</div></article>`;
   const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r}).catch(()=>new Promise(r=>setTimeout(r,800)).then(()=>fetch(u,{cache:'reload'})).then(r=>{if(!r.ok)throw 0;return r}));
   Promise.all([get('articles/'+it.art+'.html').then(r=>r.text()),it.st?get('strategy/'+it.art+'.json').then(r=>r.json()).catch(()=>null):null]).then(([h,s])=>{const a=document.getElementById('artbody');if(!a)return;a.innerHTML=h;if(s)strat(a,s)}).catch(()=>{const a=document.getElementById('artbody');if(a)a.innerHTML='<p>This piece couldn\'t load. Please refresh and try again.</p>'});
  }
  if(it.url){f+=`<a class="btn ${it.yt?'o':'d'}" href="${esc(it.url)}" target="_blank" rel="noopener">Read it live on ${esc(host(it.url))}</a>`;}
  if(!b){const media=card.querySelector('.media').innerHTML;b=`<div class="prev"><span class="media">${media}</span><div class="pbody"><p>${esc(it.desc)}</p></div></div>`;}
+ f+=`<button class="btn o" type="button" id="vlink">Copy link to this sample</button>`;
  vb.innerHTML=b;vf.innerHTML=f;
+ const url=location.origin+location.pathname+'#sample/'+(it.art||i);history.replaceState(null,'','#sample/'+(it.art||i));
+ document.getElementById('vlink').onclick=async e=>{try{await navigator.clipboard.writeText(url);e.target.textContent='Link copied'}catch(_){e.target.textContent=url}};
  dlg.querySelectorAll('.prev .badge,.prev .stat').forEach(e=>e.remove());
  dlg.showModal();vb.scrollTop=0;
 }
@@ -307,7 +310,8 @@ document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>ope
 const close=()=>{dlg.close()};
 document.getElementById('vx').addEventListener('click',close);
 dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
-dlg.addEventListener('close',()=>{vb.innerHTML=''});
+dlg.addEventListener('close',()=>{vb.innerHTML='';if(location.hash.startsWith('#sample/'))history.replaceState(null,'',location.pathname)});
+const deep=()=>{const m=location.hash.match(/^#sample\/(.+)$/);if(!m)return;const i=D.findIndex((x,k)=>x.art===decodeURIComponent(m[1])||String(k)===m[1]);if(i<0)return;const c=document.querySelector('.card[data-i="'+i+'"]');c?.closest('.sec')?.scrollIntoView();open(i,c)};deep();window.addEventListener('hashchange',deep);
 const b=document.getElementById('copyEmail');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('{{EMAIL}}');b.textContent='Copied'}catch(e){b.textContent='{{EMAIL}}'}setTimeout(()=>{b.textContent='Copy email'},2500)});
 }

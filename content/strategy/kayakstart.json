@@ -1,0 +1,36 @@
+{
+ "brief": "Absolute beginners need permission and a plan. I opened by saying it's easier than it looks, defined kayaking and who can do it, then listed the essential gear and walked through getting in and out of the boat, the moment most beginners fear.",
+ "pills": [
+  "Permission first",
+  "Who can do it",
+  "Numbered gear list",
+  "Step-by-step",
+  "Fear of capsizing"
+ ],
+ "notes": [
+  {
+   "a": "Kayaking: how to get started",
+   "l": "Hook",
+   "h": "Lower the barrier",
+   "t": "Saying it's easier than it seems answers the beginner's main doubt in the first line."
+  },
+  {
+   "a": "Who can go kayaking?",
+   "l": "Inclusion",
+   "h": "Tell readers they qualify",
+   "t": "Making clear that almost anyone can kayak removes the \"is this for me?\" question before it stops them."
+  },
+  {
+   "a": "Important Kayaking Gear",
+   "l": "Utility",
+   "h": "Numbered gear list",
+   "t": "A numbered list works as a shopping checklist and supports featured snippets."
+  },
+  {
+   "a": "In and out of your kayak",
+   "l": "Confidence",
+   "h": "Coach the scary moment",
+   "t": "Getting in and out is where beginners fear tipping over. Step-by-step guidance builds confidence for the first launch."
+  }
+ ]
+}

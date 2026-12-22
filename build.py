@@ -75,7 +75,7 @@ for s in SECTIONS:
     cards = ''.join(card(i, it, s['color']) for i, it in enumerate(ITEMS) if it['sec'] == s['id'])
     sections_html.append(
         f'<section class="sec" id="{s["id"]}"><div class="wrap">'
-        f'<div class="sh"><h2><span class="dot" style="background:var(--{s["color"]})"></span>{E(s["name"])}</h2><p>{E(s["intro"])}</p></div>'
+        + (f'<div class="sh"><h2>{E(s["name"])}<span class="dot af" style="background:var(--{s["color"]})"></span><span class="tg2">{E(s["tag"])}</span></h2>' if s.get('tag') else f'<div class="sh"><h2><span class="dot" style="background:var(--{s["color"]})"></span>{E(s["name"])}</h2>')+f'<p>{E(s["intro"])}</p></div>'
         f'<div class="grid">{cards}</div>{more(sum(1 for it in ITEMS if it["sec"] == s["id"]))}</div></section>')
 
 count = str(len(ITEMS))
@@ -91,8 +91,8 @@ photo += (' </div>\n <div class="morechips" aria-hidden="true">'
           + ''.join(f'<div class="chip {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>' for c in under) + '</div>')
 
 logos = ''.join(f'<li><img src="{E(b["logo"])}" alt="{E(b["name"])}" style="height:{int(b.get("height", 40))}px" loading="lazy"></li>' for b in brands['brands'])
-data = [{**{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec')}, 'st': (ROOT / 'content' / 'strategy' / f"{it.get('art')}.json").exists()} for it in ITEMS]
-nav = ''.join(f'<a href="#{s["id"]}">{E("Blog and SEO" if s["id"] == "blog" else s["name"].split(" and ")[0])}</a>' for s in SECTIONS)
+data = [{**{k: it.get(k) for k in ('kind', 'title', 'outlet', 'desc', 'url', 'yt', 'art', 'spec', 'ghost')}, 'st': (ROOT / 'content' / 'strategy' / f"{it.get('art')}.json").exists()} for it in ITEMS]
+nav = ''.join(f'<a href="#{s["id"]}">{E(s.get("nav", s["name"]))}</a>' for s in SECTIONS)
 li = site['linkedin']
 
 page = (ROOT / 'template.html').read_text(encoding='utf-8')

@@ -1,0 +1,42 @@
+{
+ "brief": "Health benefit articles in fitness niches often overclaim. I defined paddleboarding first, then gave nine benefits, each tied to how the sport actually works the body, without promising medical results. The aim was to reassure curious readers that it's worth trying and send them off with tips to start safely.",
+ "pills": [
+  "Define first",
+  "Mechanism-led benefits",
+  "Careful claims",
+  "Scannable list",
+  "Beginner tips"
+ ],
+ "notes": [
+  {
+   "a": "Paddleboarding is a lot of fun",
+   "l": "Hook",
+   "h": "Ride the trend",
+   "t": "Calling paddleboarding all the rage meets readers in their curiosity, then the article gives them a reason beyond fun."
+  },
+  {
+   "a": "What is paddleboarding?",
+   "l": "Foundation",
+   "h": "Define it for newcomers",
+   "t": "A quick definition helps readers who've only seen it on social media, and it covers definitional searches."
+  },
+  {
+   "a": "Provides a Full Body Workout",
+   "l": "Mechanism",
+   "h": "Explain why, not just what",
+   "t": "Each benefit explains which part of paddling causes it. Mechanisms make claims believable without exaggeration."
+  },
+  {
+   "a": "Improved Mental Health",
+   "l": "Breadth",
+   "h": "Widen the reasons to try",
+   "t": "Mental health benefits reach readers who aren't fitness-driven, which broadens who the sport appeals to."
+  },
+  {
+   "a": "Tips for Starting With paddle",
+   "l": "Action",
+   "h": "Turn interest into a first session",
+   "t": "Starter tips convert curiosity into action and point readers to the site's beginner content."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "brief": "\"Kayaking is a full-body workout\" is a common claim, and this article proves it muscle by muscle. I used anatomical names alongside plain language, so it works for fitness readers and curious beginners, then added broader health benefits.",
+ "pills": [
+  "Myth to proof",
+  "Muscle-by-muscle",
+  "Plain-language anatomy",
+  "Fitness intent",
+  "Health extras"
+ ],
+ "notes": [
+  {
+   "a": "Avid kayakers love to say",
+   "l": "Hook",
+   "h": "Test a popular claim",
+   "t": "Opening with a claim everyone repeats creates curiosity: is it true? The article then proves it."
+  },
+  {
+   "a": "1. The Back Muscles",
+   "l": "Structure",
+   "h": "Start with the engine",
+   "t": "The back drives every stroke, so it comes first. Readers learn the stroke comes from the torso, not just the arms."
+  },
+  {
+   "a": "7. The Heart",
+   "l": "Surprise",
+   "h": "Include the muscle people forget",
+   "t": "Adding the heart as a muscle is a small twist that rewards readers and introduces the cardio benefits."
+  },
+  {
+   "a": "Additional Health Benefits",
+   "l": "Extension",
+   "h": "Go beyond the question",
+   "t": "After answering the question, I widen to stress and weight benefits, keeping readers on the page longer."
+  }
+ ]
+}
