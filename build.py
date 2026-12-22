@@ -86,7 +86,7 @@ SPOTS = ['c3', 'c2', 'c5', 'c4', 'c1', 'c6', 'c7', 'c8']
 TINT = {'pink': 'k', 'green': 'g', 'blue': 'u', 'white': ''}
 chips = site['photo_stats'][:8]
 photo = ''.join(f'  <div class="chip {SPOTS[i]} {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>\n' for i, c in enumerate(chips))
-under = [c for i, c in enumerate(chips) if SPOTS[i] in ('c5', 'c6', 'c7', 'c8')]
+under = chips  # on phones every chip shows in a row under the hero instead of floating on the photo
 photo += (' </div>\n <div class="morechips" aria-hidden="true">'
           + ''.join(f'<div class="chip {TINT.get(c.get("colour", "white"), "")}"><b>{E(c["number"])}</b>{E(c["label"])}</div>' for c in under) + '</div>')
 
