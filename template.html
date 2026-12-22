@@ -122,7 +122,8 @@ a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
 .sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px 40px;align-items:end;margin-bottom:28px}
 .sh h2{font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.015em}
 .sh p{margin:0;color:var(--soft);max-width:38em}
-.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:12px;vertical-align:.12em}.sh h2 .tgw{white-space:nowrap;font-size:.62em;vertical-align:.12em}.sh h2 .tg2{color:var(--soft);font-weight:700;letter-spacing:.04em}.sh h2 .dot.af{margin:0 8px 0 12px;width:11px;height:11px;vertical-align:.1em}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:12px;vertical-align:.12em}.sh h2 .hl{color:inherit;text-decoration:none}.sh h2 .hk{font-size:.5em;margin-left:10px;color:var(--soft);opacity:0;transition:opacity .2s;vertical-align:.3em}.sh h2 .hl:hover .hk,.sh h2 .hl:focus-visible .hk{opacity:1}.sec{scroll-margin-top:64px}.hl-ok{font-size:13px;font-weight:700;color:var(--soft);margin-left:10px;vertical-align:.4em}
+.sh h2 .tgw{white-space:nowrap;font-size:.62em;vertical-align:.12em}.sh h2 .tg2{color:var(--soft);font-weight:700;letter-spacing:.04em}.sh h2 .dot.af{margin:0 8px 0 12px;width:11px;height:11px;vertical-align:.1em}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
 .card{all:unset;box-sizing:border-box;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .15s,box-shadow .15s;color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(82,52,65,.18)}
@@ -311,6 +312,7 @@ const close=()=>{dlg.close()};
 document.getElementById('vx').addEventListener('click',close);
 dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
 dlg.addEventListener('close',()=>{vb.innerHTML='';if(location.hash.startsWith('#sample/'))history.replaceState(null,'',location.pathname)});
+document.querySelectorAll('.sh .hl').forEach(a=>a.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname+a.getAttribute('href'));const s=document.createElement('span');s.className='hl-ok';s.textContent='Link copied';a.after(s);setTimeout(()=>s.remove(),1800)}catch(e){}}));
 const deep=()=>{const m=location.hash.match(/^#sample\/(.+)$/);if(!m)return;const i=D.findIndex((x,k)=>x.art===decodeURIComponent(m[1])||String(k)===m[1]);if(i<0)return;const c=document.querySelector('.card[data-i="'+i+'"]');c?.closest('.sec')?.scrollIntoView();open(i,c)};deep();window.addEventListener('hashchange',deep);
 const b=document.getElementById('copyEmail');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('{{EMAIL}}');b.textContent='Copied'}catch(e){b.textContent='{{EMAIL}}'}setTimeout(()=>{b.textContent='Copy email'},2500)});
